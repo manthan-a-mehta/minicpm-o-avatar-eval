@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "moods",
+  "seconds": 10
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Why don't skeletons fight each other? They don't have the guts! Ha ha ha!",
+  "start": 1.002,
+  "end": 6.152
+ }
+]

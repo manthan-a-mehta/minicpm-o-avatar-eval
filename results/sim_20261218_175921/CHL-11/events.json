@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Can you tell me what's included in the premium plan?",
+  "start": 1.003,
+  "end": 4.953
+ },
+ {
+  "t": 7.617,
+  "event": "camera_shows",
+  "clip": "group",
+  "seconds": 6
+ }
+]

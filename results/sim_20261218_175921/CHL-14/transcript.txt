@@ -1,0 +1,2 @@
+[  1.01s] USER: What color is my shirt?
+[  4.37s] MODEL: It's a light gray color. You look very relaxed right now.

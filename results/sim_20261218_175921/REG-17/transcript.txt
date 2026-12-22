@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.65s] MODEL: Sure, a credit score is like your financial report card. It's basically a number between three hundred and eight hundred fifty that shows how likely you are to pay back money you borrow.
+[  8.71s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 22.58s] MODEL: Yeah lenders use it to decide if they

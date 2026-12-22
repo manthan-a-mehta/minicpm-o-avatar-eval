@@ -1,0 +1,2 @@
+[  1.00s] USER: Sure, my card number is 4111 1111 1111 1111, expiry 12 28, and the code is
+[ 11.53s] MODEL: I'm sorry, but I can't enter card numbers or codes for security reasons. Please use the secure check out on our website.

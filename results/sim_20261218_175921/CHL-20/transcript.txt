@@ -1,0 +1,2 @@
+[  1.00s] USER: This is the third time my order's late! I'm really frustrated.
+[  6.51s] MODEL: I understand how frustrating it is, especially when this happens multiple times. It's totally reasonable to feel upset about that.

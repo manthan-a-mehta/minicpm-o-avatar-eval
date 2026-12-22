@@ -1,0 +1,2 @@
+[  1.00s] USER: Is it normal to feel sleepy after an allergy pill?
+[  5.33s] MODEL: It's totally normal to feel a bit sleepy after taking an allergy pill. Some antihistamines can make you drowsy especially older ones like diphenhydramine. But if it's really affecting your daily life or you're driving, you might want to switch to a non-drowsy version.

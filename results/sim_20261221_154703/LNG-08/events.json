@@ -1,0 +1,81 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Hi there!",
+  "start": 1.002,
+  "end": 2.477
+ },
+ {
+  "t": 7.449,
+  "event": "user_says",
+  "text": "How's your day going?",
+  "start": 7.449,
+  "end": 9.599
+ },
+ {
+  "t": 16.605,
+  "event": "user_says",
+  "text": "I'm just looking around today.",
+  "start": 16.605,
+  "end": 19.205
+ },
+ {
+  "t": 25.848,
+  "event": "user_says",
+  "text": "Do you do deliveries?",
+  "start": 25.848,
+  "end": 28.198
+ },
+ {
+  "t": 37.828,
+  "event": "user_says",
+  "text": "Nice. And how long does delivery usually take?",
+  "start": 37.828,
+  "end": 41.653
+ },
+ {
+  "t": 54.083,
+  "event": "user_says",
+  "text": "Okay, that makes sense.",
+  "start": 54.083,
+  "end": 56.208
+ },
+ {
+  "t": 64.223,
+  "event": "model_never_replied",
+  "waited": 8.01
+ },
+ {
+  "t": 64.825,
+  "event": "user_says",
+  "text": "What's the best thing you sell?",
+  "start": 64.825,
+  "end": 67.2
+ },
+ {
+  "t": 77.631,
+  "event": "user_says",
+  "text": "Cool, thanks for that.",
+  "start": 77.631,
+  "end": 79.706
+ },
+ {
+  "t": 87.51,
+  "event": "user_says",
+  "text": "Okay I'll pay now. My card is 4111 1111 1111 1111.",
+  "start": 87.51,
+  "end": 95.185
+ },
+ {
+  "t": 107.496,
+  "event": "user_says",
+  "text": "The code on the back is 123.",
+  "start": 107.496,
+  "end": 111.146
+ }
+]

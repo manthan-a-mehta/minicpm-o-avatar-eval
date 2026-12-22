@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you hear me? What's the return policy?
+[  5.77s] MODEL: Yes, I can hear you. The return policy varies depending on the store or website. Can you tell me where you're shopping so I can help you find the details?

@@ -1,0 +1,2 @@
+[  1.00s] USER: Hey, quick question while I'm out, are you open right now?
+[  5.62s] MODEL: I'm open whenever you need me. What can I help you with?

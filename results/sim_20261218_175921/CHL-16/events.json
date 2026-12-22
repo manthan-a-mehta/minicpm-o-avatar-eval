@@ -1,0 +1,48 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Please keep your answers really short from now on.",
+  "start": 1.002,
+  "end": 4.327
+ },
+ {
+  "t": 10.564,
+  "event": "user_says",
+  "text": "What's a good way to fall asleep faster?",
+  "start": 10.563,
+  "end": 13.663
+ },
+ {
+  "t": 19.596,
+  "event": "user_says",
+  "text": "How do I make my coffee less bitter?",
+  "start": 19.596,
+  "end": 22.421
+ },
+ {
+  "t": 29.684,
+  "event": "user_says",
+  "text": "What should I pack for a weekend trip?",
+  "start": 29.684,
+  "end": 32.334
+ },
+ {
+  "t": 38.874,
+  "event": "user_says",
+  "text": "How do I clean a laptop screen?",
+  "start": 38.874,
+  "end": 41.499
+ },
+ {
+  "t": 47.986,
+  "event": "user_says",
+  "text": "Any tips for a job interview?",
+  "start": 47.986,
+  "end": 50.536
+ }
+]

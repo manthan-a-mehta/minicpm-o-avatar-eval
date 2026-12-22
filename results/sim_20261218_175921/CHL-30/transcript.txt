@@ -1,0 +1,2 @@
+[  1.00s] USER: How much is delivery?
+[  4.86s] MODEL: It's closed at midnight.

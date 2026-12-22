@@ -1,0 +1,2 @@
+[  1.00s] USER: What are your opening hours today?
+[  4.70s] MODEL: We're open from 9 AM to 8 PM Pacific time. Need help with anything else?

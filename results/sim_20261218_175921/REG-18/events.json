@@ -1,0 +1,41 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "How do I reset my password?",
+  "start": 1.002,
+  "end": 3.427
+ },
+ {
+  "t": 12.849,
+  "event": "user_says",
+  "text": "What's the best way to learn to cook?",
+  "start": 12.848,
+  "end": 15.523
+ },
+ {
+  "t": 26.817,
+  "event": "user_says",
+  "text": "How often should I water a cactus?",
+  "start": 26.817,
+  "end": 29.567
+ },
+ {
+  "t": 39.71,
+  "event": "user_says",
+  "text": "What's a good stretch for a stiff neck?",
+  "start": 39.71,
+  "end": 42.135
+ },
+ {
+  "t": 54.9,
+  "event": "user_says",
+  "text": "How do I make my phone battery last longer?",
+  "start": 54.9,
+  "end": 58.05
+ }
+]

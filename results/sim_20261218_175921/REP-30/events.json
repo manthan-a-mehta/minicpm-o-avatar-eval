@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.146,
+  "event": "background",
+  "sound": "street",
+  "snr_db": 20,
+  "start": 0.144,
+  "end": 40.144
+ },
+ {
+  "t": 1.148,
+  "event": "user_says",
+  "text": "Can I pick up my order today?",
+  "start": 1.147,
+  "end": 3.623
+ }
+]

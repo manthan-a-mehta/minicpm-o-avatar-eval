@@ -1,0 +1,4 @@
+[  1.00s] USER: What time do you usually open?
+[  4.48s] MODEL: We're open Monday to Saturday from 9 AM to 8 PM, and Sunday from 10 AM to 6 PM Pacific time.
+[ 12.90s] USER: Okay, that's all I needed. Thanks, bye!
+[ 17.70s] MODEL: You're welcome! Have a great day.

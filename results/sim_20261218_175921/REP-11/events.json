@@ -1,0 +1,41 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "So last summer I went on a road trip up the coast with two friends.",
+  "start": 1.002,
+  "end": 5.877
+ },
+ {
+  "t": 6.68,
+  "event": "user_says",
+  "text": "We planned everything, the hotels, the stops, even the playlist.",
+  "start": 6.68,
+  "end": 11.33
+ },
+ {
+  "t": 12.133,
+  "event": "user_says",
+  "text": "And then on day two the car broke down in the middle of nowhere,",
+  "start": 12.133,
+  "end": 16.633
+ },
+ {
+  "t": 17.337,
+  "event": "user_says",
+  "text": "and we ended up staying three nights in this tiny town with one diner.",
+  "start": 17.336,
+  "end": 22.136
+ },
+ {
+  "t": 22.939,
+  "event": "user_says",
+  "text": "Honestly, it turned out to be the best part of the whole trip. What do you think about that?",
+  "start": 22.939,
+  "end": 28.614
+ }
+]

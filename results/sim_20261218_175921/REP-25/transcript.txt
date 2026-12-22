@@ -1,0 +1,3 @@
+[  1.00s] USER: Hi! We're planning a trip. What are your cheapest flights to Denver?
+[  6.47s] MODEL: Sure I can.
+[  9.52s] MODEL: Got it. For the cheapest adult tickets to Denver

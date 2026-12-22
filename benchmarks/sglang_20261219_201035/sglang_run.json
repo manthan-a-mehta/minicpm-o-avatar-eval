@@ -1,0 +1,3759 @@
+{
+ "engine": "sglang-omni",
+ "commit": "e201a91b96d6120803f39ba2fc6e8cd76cc05eb8",
+ "max_sessions": 16,
+ "mps": "auto",
+ "startup_s": 140,
+ "gpu_mem_idle_gb": 58.9,
+ "gpu_total_gb": 79.6,
+ "gpu_mem_peak_gb": 61.9,
+ "sessions": [
+  {
+   "id": "L8-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.63,
+   "reply_gap_max_s": 0.77,
+   "heard_gap_median_s": 0.92,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 26,
+   "queue_wait_s": 0.06,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "86/86",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 2.72,
+   "level": 8,
+   "user": 1,
+   "wall_s": 88.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: I'll need to know which service you want to reset the password for.\n[  9.94s] USER: What's the best way to learn to cook?\n[ 13.25s] MODEL: The best way is usually hands-on practice and following tried recipes. Try simple dishes first so you can build your skills step by step.\n[ 25.17s] USER: How often should I water a cactus?\n[ 28.12s] MODEL: It depends on the type of cactus but most commonly they only need watering once every two to four weeks. Water deeply when you do water them, letting the soil dry out completely between sessions. If it's in a very dry place you might even be able to go longer without watering.\n[ 48.30s] USER: What's a good stretch for a stiff neck?\n[ 51.17s] MODEL: Try tilting your head gently to one side until you feel a stretch in that shoulder. Hold it for about twenty seconds then switch sides. You should also try slowly rotating your neck both ways.\n[ 67.32s] USER: How do I make my phone battery last longer?\n[ 71.19s] MODEL: Lowering the screen brightness helps a lot since screens use a big chunk of power. Also turning off background app refresh can save battery life too."
+  },
+  {
+   "id": "L8-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.83,
+   "reply_gap_max_s": 1.04,
+   "heard_gap_median_s": 1.11,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 40,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "117/117",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 0.74,
+   "level": 8,
+   "user": 2,
+   "wall_s": 119.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.21s] MODEL: To reset your password, first try the \"forgot password\" option on the login page. If that doesn't work, you might need to contact customer support or use a recovery method like an email or phone number linked to your account.\n[ 21.69s] USER: What's the best way to learn to cook?\n[ 25.20s] MODEL: Practice regularly and start with simple recipes. Try watching cooking shows or following step-by-step videos online. Cooking with family or friends can also help you learn new techniques. And don't forget to experiment with different ingredients as you go.\n[ 42.27s] USER: How often should I water a cactus?\n[ 45.12s] MODEL: It depends on the type of cactus but most prefer dry soil between waterings. As a general rule, wait until the soil is completely dry before watering again. This could be every one to two weeks depending on the environment. Overwatering is the most common cause of problems so less is often more.\n[ 67.88s] USER: What's a good stretch for a stiff neck?\n[ 71.22s] MODEL: A good stretch for stiff neck is the gentle side to side tilt. Slowly turn your head from one shoulder to the other without jerking. You should feel a light stretch along the side of your neck holding each position for about 15 seconds. If it hurts stop immediately. You can also gently roll your shoulders forward and backward to loosen up tight muscles around the neck area.\n[101.11s] USER: How do I make my phone battery last longer?\n[105.30s] MODEL: Turn off background app refresh and lower screen brightness. Use airplane mode when not needed and avoid unnecessary push notifications. These steps can reduce battery drain significantly."
+  },
+  {
+   "id": "L8-U3",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.09,
+   "reply_gap_max_s": 1.24,
+   "heard_gap_median_s": 1.29,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 26,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.22,
+   "steps_answered": "83/83",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.36,
+   "level": 8,
+   "user": 3,
+   "wall_s": 85.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: Click the 'Forgot password' link on the login page, then follow the instructions. You might need to verify your email or phone number first.\n[ 13.27s] USER: What's the best way to learn to cook?\n[ 17.15s] MODEL: The best way is hands-on practice. Start with simple recipes, watch cooking videos, and try different ingredients until you get comfortable.\n[ 29.71s] USER: How often should I water a cactus?\n[ 33.20s] MODEL: Cacti prefer dry soil so water them only every 2 to 3 weeks depending on the season. When you do water it, give it a good soak but let the pot drain well afterward.\n[ 45.68s] USER: What's a good stretch for a stiff neck?\n[ 49.20s] MODEL: Try gently tilting your head toward each shoulder slowly without forcing it. Hold for about 15 seconds per side. This helps loosen tight muscles in your neck.\n[ 62.84s] USER: How do I make my phone battery last longer?\n[ 67.23s] MODEL: Lower the screen brightness, turn off background apps, and avoid using location services when not needed. These changes can significantly extend battery life during heavy use."
+  },
+  {
+   "id": "L8-U4",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.56,
+   "reply_gap_max_s": 0.84,
+   "heard_gap_median_s": 0.76,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 31,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "85/85",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.99,
+   "level": 8,
+   "user": 4,
+   "wall_s": 87.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.27s] MODEL: Okay, you should try resetting it through the official website. If that doesn't work, let me know what happens next.\n[ 12.96s] USER: What's the best way to learn to cook?\n[ 16.20s] MODEL: The best way is to practice often. You can start with simple dishes and follow recipes carefully. Watching cooking shows or YouTube videos also helps. Don't worry if your first attempts aren't perfect.\n[ 31.27s] USER: How often should I water a cactus?\n[ 34.19s] MODEL: It depends on the type, but most cacti need watering once every one to two weeks. Always check the soil first\u2014if it's dry, then water it deeply. Overwatering is a common mistake so less is usually more.\n[ 49.25s] USER: What's a good stretch for a stiff neck?\n[ 52.18s] MODEL: Try gently tilting your head side to side slowly. You can also use your hand to apply light pressure. Hold each stretch for about 15 seconds and repeat a few times.\n[ 66.31s] USER: How do I make my phone battery last longer?\n[ 70.26s] MODEL: Lower the screen brightness and turn off background apps. Also avoid using GPS constantly and keep Wi-Fi off when not needed."
+  },
+  {
+   "id": "L8-U5",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.67,
+   "reply_gap_max_s": 1.29,
+   "heard_gap_median_s": 1.41,
+   "talk_over_user_s": 1.71,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 76,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.18,
+   "step_time_p95_s": 0.22,
+   "steps_answered": "201/201",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 1.96,
+   "level": 8,
+   "user": 5,
+   "wall_s": 203.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.10s] MODEL: To reset your password, you should go to the login page of the website or app where you need to access an account. Look for a \"Forgot Password\" link and click on it. Then follow the prompts usually entering your registered email address or phone number. The system will send a verification code to that contact method. After receiving the code, enter it in the designated field, then set a new password according to the requirements. If you're having trouble finding the link, check the help center or contact customer support directly.\n[ 49.08s] USER: What's the best way to learn to cook?\n[ 52.15s] MODEL: Learning to cook starts with simple recipes so begin with basic dishes like scrambled eggs or pasta that only require a few ingredients. You can watch video tutorials on YouTube or follow step-by-step instructions from cooking apps which often have clear photos. Don't be discouraged if things don't turn out perfectly at first every chef was once a beginner. Practice regularly and gradually try more complex recipes as you get comfortable with techniques like stirring frying or boiling.\n[ 88.24s] USER: How often should I water a cactus?\n[ 92.20s] MODEL: Cacti are adapted to dry environments so they generally don't need frequent watering. A good rule is to water deeply but infrequently during growing season s spring through fall maybe once every two weeks depending on the climate. In winter when growth slows down reduce watering to almost monthly or even longer. Always let the soil dry completely between waterings to avoid root rot caused by overwatering.\n[121.36s] USER: What's a good stretch for a stiff neck?\n[124.16s] MODEL: For stiff necks, try gently tilting your head slowly to each shoulder until you feel a stretch in the side of your neck. Hold that position for about 15 to 30 seconds before switching sides. This helps release tension without putting strain on your neck muscles. It's important not to force the movement since stiff necks can sometimes indicate underlying issues. If discomfort continues after stretching, consult a healthcare provider.\n[160.64s] USER: How do I make my phone battery last longer?\n[165.08s] MODEL: To make your battery last longer, start by turning down screen brightness because it uses the most power. Also switch off background app refresh ing and location services unless you really need them. Turn off Bluetooth and Wi-Fi when not in use too. Using airplane mode briefly cuts all wireless signals and can give you extra time. Lowering notification volume also helps save power. Try these small changes and see how much longer your phone lasts."
+  },
+  {
+   "id": "L8-U6",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.93,
+   "reply_gap_max_s": 1.06,
+   "heard_gap_median_s": 1.21,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 40,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.21,
+   "steps_answered": "104/104",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.48,
+   "level": 8,
+   "user": 6,
+   "wall_s": 106.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.11s] MODEL: To reset your password, you'll need to visit the website or app's login page and select the option for \"Forgot Password\".\n[ 14.52s] USER: What's the best way to learn to cook?\n[ 18.20s] MODEL: I'd recommend starting with simple recipes. Try following step-by-step video tutorials so you can see exactly how each dish is made. Once you get comfortable, you can start experimenting by adjusting seasonings or ingredients based on what you like.\n[ 35.36s] USER: How often should I water a cactus?\n[ 39.17s] MODEL: Cacti prefer dry conditions, so you should only water them every 10 to 14 days during growing season. Make sure the soil is completely dry before giving it any more water. Overwatering is one of the most common reasons cacti die.\n[ 56.83s] USER: What's a good stretch for a stiff neck?\n[ 60.19s] MODEL: A great stretch is to gently tilt your head toward the shoulder opposite the tightness until you feel a mild pull in your neck muscles. Hold that position for about 30 seconds. Do both sides if possible. You can also try rolling your head slowly from side to side to loosen up the joints.\n[ 79.22s] USER: How do I make my phone battery last longer?\n[ 83.20s] MODEL: Lowering screen brightness, turning off background app refresh, and enabling low power mode can make a big difference. Avoid using GPS navigation when not needed since it drains battery fast. If you're watching videos, keep the sound muted whenever possible."
+  },
+  {
+   "id": "L8-U7",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.58,
+   "reply_gap_max_s": 0.69,
+   "heard_gap_median_s": 0.78,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 37,
+   "queue_wait_s": 0.05,
+   "step_time_median_s": 0.18,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "109/109",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.6,
+   "level": 8,
+   "user": 7,
+   "wall_s": 111.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.12s] MODEL: To reset your password, first you'll need to access the account recovery page. Do you remember what email address or phone number was linked to your account?\n[ 16.84s] USER: What's the best way to learn to cook?\n[ 20.19s] MODEL: I'd recommend starting with simple recipes like pasta, stir fries, or sandwiches. Then, practice following instructions step by step. Watching cooking videos can help a lot too. What kind of food are you interested in learning first?\n[ 38.23s] USER: How often should I water a cactus?\n[ 41.16s] MODEL: That depends on the type and size but generally cacti prefer dry conditions so watering once every two to four weeks is usually enough. Check if the soil feels completely dry before watering again. Overwatering is a common cause of cactus problems.\n[ 60.25s] USER: What's a good stretch for a stiff neck?\n[ 63.17s] MODEL: Try gently tilting your head to one side until you feel a stretch in the back of your neck then hold it for about 15 seconds. You can also roll your shoulders forward slowly. Don't force any movement; gentle stretching works best.\n[ 84.02s] USER: How do I make my phone battery last longer?\n[ 87.10s] MODEL: Lower the screen brightness and turn off background app refresh. Also, use airplane mode when not needed since constant searching for signals drains battery quickly. Reduce notifications as well."
+  },
+  {
+   "id": "L8-U8",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.97,
+   "reply_gap_max_s": 1.6,
+   "heard_gap_median_s": 1.39,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 29,
+   "queue_wait_s": 0.02,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.24,
+   "steps_answered": "82/82",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.82,
+   "level": 8,
+   "user": 8,
+   "wall_s": 84.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.11s] MODEL: You can reset your password by clicking on the link provided in the email or text message sent to you.\n[ 12.56s] USER: What's the best way to learn to cook?\n[ 16.20s] MODEL: The best way is to start with simple recipes, follow instructions carefully, and practice regularly. Try watching cooking videos, taking a class, or asking someone who cooks well for tips.\n[ 30.32s] USER: How often should I water a cactus?\n[ 34.26s] MODEL: Water it once every two to four weeks depending on the season. If the soil feels dry when you stick your finger in, it's time to water. Over watering can damage the plant.\n[ 46.19s] USER: What's a good stretch for a stiff neck?\n[ 50.22s] MODEL: Gently tilt your head toward each shoulder slowly without forcing it and hold it for 15 seconds on each side. Also try rolling your head in small circles slowly.\n[ 64.71s] USER: How do I make my phone battery last longer?\n[ 68.19s] MODEL: Turn off background app refresh, reduce screen brightness, limit location services, and turn off Bluetooth when not using them."
+  },
+  {
+   "id": "L12-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.12,
+   "reply_gap_max_s": 1.38,
+   "heard_gap_median_s": 1.32,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 46,
+   "queue_wait_s": 0.06,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.28,
+   "steps_answered": "124/124",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 3.7,
+   "level": 12,
+   "user": 1,
+   "wall_s": 126.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.17s] MODEL: You can reset your password by going to the website login page. Look for a \"Forgot Password?\" or similar link, click it and follow the instructions. If you have an email associated with your account, enter it so they can send you a reset link.\n[ 23.40s] USER: What's the best way to learn to cook?\n[ 27.19s] MODEL: I'd recommend starting with simple recipes that use common ingredients. Watch cooking videos or follow step-by-step tutorials online. Practice regularly and don't be afraid to make mistakes; they help you learn. Try adjusting seasonings as you go too. As you get more comfortable you'll start experimenting with new dishes.\n[ 49.36s] USER: How often should I water a cactus?\n[ 53.25s] MODEL: Cacti need very little water. Most of them should only be watered once every two to four weeks depending on the weather. When you do water them give them a good soak until water drains from the bottom but avoid keeping the soil soggy. Overwatering is the most common reason people kill their cacti.\n[ 72.39s] USER: What's a good stretch for a stiff neck?\n[ 76.19s] MODEL: One effective stretch is the chin tuck. Sit up straight gently pull your head back so your chin points toward your chest hold it there for about fifteen seconds then release. Do this three times. It helps loosen tight neck muscles without straining your spine.\n[ 98.25s] USER: How do I make my phone battery last longer?\n[102.22s] MODEL: Lower the screen brightness since display uses a lot of power. Also turn off background app refresh if you're not using them. Limit location services for apps when you're indoors. And try turning airplane mode on when you're not making calls. These small changes add up."
+  },
+  {
+   "id": "L12-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.79,
+   "reply_gap_max_s": 1.17,
+   "heard_gap_median_s": 1.16,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 90,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.29,
+   "steps_answered": "190/190",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.48,
+   "level": 12,
+   "user": 2,
+   "wall_s": 192.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: To reset your password, you'll need to access the account settings. First try logging into your account on the website or app. If that doesn't work look for a forgot password link usually at the login page. Clicking it will prompt you to enter your email address associated with the account. After submitting it check your inbox for an email from the service provider. The email should include a link or code to reset your password. Follow the instructions in that email carefully and set a new strong password. If you don't see the email, make sure to check your spam folder.\n[ 38.37s] USER: What's the best way to learn to cook?\n[ 42.22s] MODEL: I recommend starting by trying simple recipes. You can find lots of beginner friendly options online like scrambled eggs or pasta. Watch videos on platforms like YouTube because they show you exactly what to do step by step. Practice regularly so you get comfortable with the tools and techniques. Don't worry about mistakes every cook makes them at first. Over time you'll build confidence as you learn different flavors and methods. What kind of food are you most interested in cooking?\n[ 76.59s] USER: How often should I water a cactus?\n[ 80.13s] MODEL: It depends on where you live but generally cacti prefer dry conditions so water deeply once every two to four weeks depending on how fast the soil dries out. If the top inch of soil is completely dry before the next watering that's usually a good sign. In very hot weather you might need to water slightly more often but avoid overwatering which can cause root rot.\n[105.87s] USER: What's a good stretch for a stiff neck?\n[109.25s] MODEL: A gentle neck stretch works well start by sitting or standing tall then slowly tilt your head toward one shoulder letting your ear drop down gently toward your shoulder hold it there for 15 to 30 seconds until you feel a mild stretch in the side of your neck repeat on the other side. You can also do slow neck rolls tilting your head forward backward left and right in small circles to loosen up the muscles. Always move slowly and stop if you feel any sharp pain since stretching too hard can actually make stiffness worse.\n[147.86s] USER: How do I make my phone battery last longer?\n[151.22s] MODEL: There are some easy things you can try turn down the screen brightness even a little helps and turn off background app refresh when you don't need it. Also close unused apps and use airplane mode when you're not actively using data or Wi-Fi. Turning off location services for apps you aren't using also saves power. Another tip is to lower the screen timeout setting so the display turns off faster after you put the phone down. These changes add up and give you more battery life throughout the day."
+  },
+  {
+   "id": "L12-U3",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.6,
+   "reply_gap_max_s": 0.69,
+   "heard_gap_median_s": 0.89,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 15,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.17,
+   "step_time_p95_s": 0.22,
+   "steps_answered": "64/64",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.25,
+   "level": 12,
+   "user": 3,
+   "wall_s": 66.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.11s] MODEL: You can reset your password by clicking the forgot password link.\n[ 10.04s] USER: What's the best way to learn to cook?\n[ 13.12s] MODEL: The best way is to practice regularly, start with simple recipes and watch cooking tutorials.\n[ 22.75s] USER: How often should I water a cactus?\n[ 26.19s] MODEL: Cacti need very little water, so water them once every two weeks or more depending on the season.\n[ 34.16s] USER: What's a good stretch for a stiff neck?\n[ 37.19s] MODEL: Try tilting your head slowly from side to side gently, holding each stretch for about twenty seconds.\n[ 46.71s] USER: How do I make my phone battery last longer?\n[ 50.14s] MODEL: Lower screen brightness, turn off background app refresh and use airplane mode when not needed."
+  },
+  {
+   "id": "L12-U4",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.42,
+   "reply_gap_max_s": 0.9,
+   "heard_gap_median_s": 1.1,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 69,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "164/164",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.25,
+   "level": 12,
+   "user": 4,
+   "wall_s": 166.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.17s] MODEL: Okay, first check if you have access to the email linked to your account. If so, go to the website's login page and look for a forgot password or reset link. Click that and enter the email address associated with your account. Then follow the instructions in the confirmation email. If you don't have access to that email or it doesn't work, try using the phone number option instead.\n[ 33.11s] USER: What's the best way to learn to cook?\n[ 36.21s] MODEL: Start by finding simple recipes that use basic ingredients like pasta or scrambled eggs. Watch cooking videos on YouTube or TikTok because they show everything step by step. Practice often and don't worry about mistakes. Cooking is all about learning as you go. Try keeping notes of what works and what doesn't so you can improve next time. And always taste as you go to adjust seasoning. It gets easier with practice.\n[ 68.15s] USER: How often should I water a cactus?\n[ 71.15s] MODEL: The best way depends on the type but most cacti only need water once every two to four weeks. Always wait until the soil is completely dry before watering again. Overwatering is the biggest reason cacti die. When you do water them give them a thorough soak then let any excess drain out of the pot.\n[ 94.89s] USER: What's a good stretch for a stiff neck?\n[ 98.22s] MODEL: One great stretch is called the chin tuck. Just gently pull your head forward while keeping your chin slightly tucked into your chest. You should feel a mild stretch in the back of your neck. Hold it for about 15 seconds and repeat three times. This helps release tension from sitting too long at a computer.\n[123.81s] USER: How do I make my phone battery last longer?\n[127.10s] MODEL: There are several things you can do. First lower the screen brightness since that uses the most power. Also turn off background app refresh and location services when not needed. Reduce notifications, especially those that light up the screen. Turn on low power mode or airplane mode if possible. Avoid charging above eighty percent unless absolutely necessary. These small changes add up to much more battery life over the day."
+  },
+  {
+   "id": "L12-U5",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.92,
+   "reply_gap_max_s": 1.55,
+   "heard_gap_median_s": 1.57,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 47,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "111/111",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 2.14,
+   "level": 12,
+   "user": 5,
+   "wall_s": 113.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.12s] MODEL: I can help you with that. Do you remember your email address associated with the account?\n[ 11.60s] USER: What's the best way to learn to cook?\n[ 15.20s] MODEL: The best way to learn cooking is through practice, and there are many ways to do it. You could watch cooking videos online, follow recipes from books or apps, or even take a class if possible. Start with simple dishes so you can build confidence before trying more complex meals.\n[ 34.94s] USER: How often should I water a cactus?\n[ 39.24s] MODEL: It depends on where you live, but most cacti need very little water. A good rule of thumb is to water deeply once every two to four weeks during growing season. Water less in winter when they're dormant. Let the soil dry out completely between waterings to avoid root rot.\n[ 59.41s] USER: What's a good stretch for a stiff neck?\n[ 63.20s] MODEL: One helpful stretch is the side neck stretch. Gently tilt your head toward one shoulder until you feel a mild stretch along the opposite side of your neck. Hold it for about thirty seconds then switch sides. This helps release tension without straining your neck too much.\n[ 83.13s] USER: How do I make my phone battery last longer?\n[ 87.20s] MODEL: Lowering the screen brightness and turning off background app refresh can really help. Also try turning airplane mode on occasionally to stop constant signal searching. Reduce notifications as they wake up the screen often. These small changes add up over time."
+  },
+  {
+   "id": "L12-U6",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.77,
+   "reply_gap_max_s": 0.95,
+   "heard_gap_median_s": 1.1,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 23,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "77/77",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.98,
+   "level": 12,
+   "user": 6,
+   "wall_s": 79.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.16s] MODEL: Okay, first try entering your email address or username on the login page. If you see a forgot password option click it then follow the steps to reset it.\n[ 16.28s] USER: What's the best way to learn to cook?\n[ 19.10s] MODEL: I recommend starting with simple recipes like scrambled eggs or pasta watch videos online and practice regularly. You'll get better as you go.\n[ 32.51s] USER: How often should I water a cactus?\n[ 36.21s] MODEL: Cacti need very little water so once every two to four weeks is usually enough make sure the soil is completely dry before watering.\n[ 47.06s] USER: What's a good stretch for a stiff neck?\n[ 50.25s] MODEL: Try gently tilting your head side to side slowly let gravity help stretch the muscles. Don't force it though.\n[ 60.17s] USER: How do I make my phone battery last longer?\n[ 64.22s] MODEL: Lower the screen brightness, turn off background apps, and avoid using GPS when possible. These small changes add up."
+  },
+  {
+   "id": "L12-U7",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.54,
+   "reply_gap_max_s": 0.8,
+   "heard_gap_median_s": 0.97,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 40,
+   "queue_wait_s": 0.02,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.24,
+   "steps_answered": "103/103",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 0.84,
+   "level": 12,
+   "user": 7,
+   "wall_s": 105.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.23s] MODEL: To reset your password, you usually need to access the account's settings page or security options. Do you know which website or app this is for so I can help you more specifically?\n[ 17.89s] USER: What's the best way to learn to cook?\n[ 21.11s] MODEL: There are a lot of ways to learn how to cook. You could try watching some cooking videos on YouTube first, then start practicing yourself. If you want it really quickly, you might consider taking a class with an experienced chef. What kind of food do you like most?\n[ 41.34s] USER: How often should I water a cactus?\n[ 44.24s] MODEL: Usually, cacti don't need much water at all. You should wait until the soil has completely dried out before watering again. In general, once every two weeks would be fine. Of course, if you live in a place where it's very dry, you may need to adjust accordingly.\n[ 62.28s] USER: What's a good stretch for a stiff neck?\n[ 65.18s] MODEL: Try gently tilting your head to one side as far as you can go without pain, hold that stretch for about 15 seconds and repeat three times. This will help loosen up tight muscles. Also remember not to force anything.\n[ 81.26s] USER: How do I make my phone battery last longer?\n[ 85.18s] MODEL: Lowering the screen brightness and turning off background apps when they're not needed helps a lot. Also, try reducing the resolution of video streaming automatically. Do you often watch videos on your phone?"
+  },
+  {
+   "id": "L12-U8",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.64,
+   "reply_gap_max_s": 0.95,
+   "heard_gap_median_s": 0.84,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 12,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.16,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "58/58",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 3.25,
+   "level": 12,
+   "user": 8,
+   "wall_s": 60.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.14s] MODEL: To reset your password, you'll need to go through the account's settings.\n[ 11.03s] USER: What's the best way to learn to cook?\n[ 14.18s] MODEL: The best way is practice, try simple recipes first and watch videos for tips.\n[ 23.23s] USER: How often should I water a cactus?\n[ 26.25s] MODEL: It depends on the type but usually every two weeks works well.\n[ 34.20s] USER: What's a good stretch for a stiff neck?\n[ 37.26s] MODEL: Gently tilt your head toward each shoulder slowly until you feel a stretch in the side of your neck.\n[ 45.04s] USER: How do I make my phone battery last longer?\n[ 49.13s] MODEL: Reduce screen brightness and turn off background app updates."
+  },
+  {
+   "id": "L12-U9",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.37,
+   "reply_gap_max_s": 0.83,
+   "heard_gap_median_s": 1.0,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 29,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "75/75",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.48,
+   "level": 12,
+   "user": 9,
+   "wall_s": 77.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.22s] MODEL: I see you're having some trouble with your password. Can you tell me which account it is?\n[ 10.33s] USER: What's the best way to learn to cook?\n[ 13.11s] MODEL: Cooking's a fun skill to learn, start by trying easy recipes and watch some cooking videos. Practice often and don't be afraid to make mistakes. They're part of the learning process.\n[ 26.11s] USER: How often should I water a cactus?\n[ 29.23s] MODEL: Cacti need very little water, so once every two weeks should usually be enough. If the soil feels dry on top, then give it a quick soak. Overwatering can cause root rot though.\n[ 42.52s] USER: What's a good stretch for a stiff neck?\n[ 45.23s] MODEL: Try gently tilting your head side to side slowly or use your hand to gently pull your ear towards your shoulder. Do these for about thirty seconds each side.\n[ 57.23s] USER: How do I make my phone battery last longer?\n[ 61.21s] MODEL: Lower the screen brightness, turn off background app refresh ing, and avoid using GPS when not needed. Also turning off 5G helps too."
+  },
+  {
+   "id": "L12-U10",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.88,
+   "reply_gap_max_s": 1.05,
+   "heard_gap_median_s": 1.08,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 13,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.17,
+   "step_time_p95_s": 0.21,
+   "steps_answered": "59/59",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.63,
+   "level": 12,
+   "user": 10,
+   "wall_s": 61.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.16s] MODEL: You can click on the forgot password link, usually found near the login field.\n[ 13.56s] USER: What's the best way to learn to cook?\n[ 17.19s] MODEL: Practice regularly with simple recipes and watch cooking shows or YouTube videos for tips.\n[ 24.39s] USER: How often should I water a cactus?\n[ 28.19s] MODEL: Water it deeply once every two to three weeks, depending on the season.\n[ 34.10s] USER: What's a good stretch for a stiff neck?\n[ 37.20s] MODEL: Gently tilt your head toward each shoulder slowly without forcing it.\n[ 45.19s] USER: How do I make my phone battery last longer?\n[ 49.22s] MODEL: Lower screen brightness, turn off background apps, and use airplane mode when possible."
+  },
+  {
+   "id": "L12-U11",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.63,
+   "reply_gap_max_s": 0.97,
+   "heard_gap_median_s": 1.17,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 26,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.29,
+   "steps_answered": "83/83",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.58,
+   "level": 12,
+   "user": 11,
+   "wall_s": 85.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: To reset your password, you'll need to access the account's settings. If it's an email, look for a \"forgot password\" link usually found on the login page.\n[ 15.57s] USER: What's the best way to learn to cook?\n[ 19.22s] MODEL: Start with simple recipes and practice often. Watch cooking videos or take a class to learn techniques step by step.\n[ 29.08s] USER: How often should I water a cactus?\n[ 32.10s] MODEL: Most cacti only need watering once every two to four weeks, depending on the climate and potting soil. Water deeply but infrequently to avoid root rot.\n[ 45.24s] USER: What's a good stretch for a stiff neck?\n[ 48.29s] MODEL: Try tilting your head slowly toward one shoulder until you feel a gentle stretch in the opposite side of your neck. Hold that position for about thirty seconds before switching sides.\n[ 61.78s] USER: How do I make my phone battery last longer?\n[ 65.11s] MODEL: Reduce screen brightness, turn off background app refresh, and disable location services when not needed. Also limit notifications and keep apps updated to fix battery issues."
+  },
+  {
+   "id": "L12-U12",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.98,
+   "reply_gap_max_s": 1.07,
+   "heard_gap_median_s": 1.18,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 50,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.24,
+   "step_time_p95_s": 0.3,
+   "steps_answered": "118/118",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 8,
+   "stutter_s": 1.16,
+   "level": 12,
+   "user": 12,
+   "wall_s": 120.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.31s] MODEL: To reset your password, you'll need to go to the account settings page and look for a \"forgot password\" option. You might be asked to enter your email or phone number. A link or code will then be sent to you so you can create a new password. Let me know if you get stuck at any step.\n[ 25.50s] USER: What's the best way to learn to cook?\n[ 29.25s] MODEL: I'd say watching videos is really helpful because you can see exactly how ingredients are chopped and mixed. Then try cooking along with those videos as you go. Start with simple recipes like scrambled eggs or pasta, just keep practicing and don't worry about mistakes they're all part of learning.\n[ 51.10s] USER: How often should I water a cactus?\n[ 54.26s] MODEL: Most cacti only need watering once every two weeks or so, but it depends on where you live. If the soil is still dry when you stick your finger in an inch deep, you're good to go. Overwatering is what kills most houseplants, so less is usually more.\n[ 71.86s] USER: What's a good stretch for a stiff neck?\n[ 75.26s] MODEL: The easiest one is to gently tilt your head toward each shoulder slowly until you feel a stretch in the side of your neck, hold that position for about twenty seconds and do three sets on each side. It's important not to force it though, just go as far as feels comfortable.\n[ 94.09s] USER: How do I make my phone battery last longer?\n[ 98.28s] MODEL: Try turning down the screen brightness and enabling airplane mode when you're not using data. Also, close apps you're not actively using since some run in the background and use battery even if you're not looking at them. Turning off location services helps too."
+  },
+  {
+   "id": "L16-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.74,
+   "reply_gap_max_s": 1.1,
+   "heard_gap_median_s": 0.95,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 53,
+   "queue_wait_s": 0.06,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "141/141",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 8,
+   "stutter_s": 2.88,
+   "level": 16,
+   "user": 1,
+   "wall_s": 143.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.17s] MODEL: Okay, you can go to the website or app and find the password reset option. Usually it's under account settings or login page. Then enter your email address or phone number. The system will send a verification code to confirm it's you. Once confirmed, create a new password that's strong enough.\n[ 26.40s] USER: What's the best way to learn to cook?\n[ 29.28s] MODEL: You could start with easy dishes like scrambled eggs or pasta. Watch some YouTube tutorials first so you know what steps are involved. Practice step by step and don't worry about mistakes at first. Gradually try more complex recipes. Also, learn basic knife skills and cooking techniques. It's okay if things aren't perfect right away; just keep trying.\n[ 58.41s] USER: How often should I water a cactus?\n[ 62.26s] MODEL: That depends on the type of cactus but generally speaking most indoor ones need water once every two to three weeks. Wait until the soil is completely dry before watering again. Too much water can cause root rot. If you're not sure how dry the soil is stick your finger into the pot about an inch deep to check.\n[ 84.08s] USER: What's a good stretch for a stiff neck?\n[ 87.26s] MODEL: A simple one is to gently tilt your head toward each shoulder in turn. Hold for 15 seconds without forcing it too far. This helps release tension in the neck muscles. You can also do gentle rotations from side to side slowly. Always listen to your body and stop if you feel pain.\n[110.40s] USER: How do I make my phone battery last longer?\n[114.15s] MODEL: Reduce screen brightness and lower background app refreshes. Turn off location services when not needed since GPS drains power quickly. Also, avoid keeping the volume too high. Try enabling airplane mode briefly when using data-heavy apps. These small changes add up over time."
+  },
+  {
+   "id": "L16-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.1,
+   "reply_gap_max_s": 1.26,
+   "heard_gap_median_s": 1.3,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 64,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.25,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "158/158",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 8,
+   "stutter_s": 3.22,
+   "level": 16,
+   "user": 2,
+   "wall_s": 160.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: To reset your password, you need to log into the account settings first. Then, look for the option that says \"forgot password or reset\". You might need to verify your identity by entering an email address or phone number. Once verified, follow the steps to create a new password. Make sure it's strong and easy for you to remember.\n[ 27.40s] USER: What's the best way to learn to cook?\n[ 31.25s] MODEL: The best way is to practice regularly. Start with simple recipes like scrambled eggs or pasta. Watch cooking videos on YouTube or apps to learn techniques. Read recipes carefully before you start. And don't be afraid to make mistakes; they help you improve. Try cooking once or twice a week to build your skills. Do you have any favorite dishes you'd like to learn?\n[ 56.60s] USER: How often should I water a cactus?\n[ 60.27s] MODEL: Cacti are very drought resistant plants so they really don't need much water. Water them about once every two to three weeks depending on how dry the soil gets. A good rule of thumb is to wait until the top inch of soil is completely dry before watering again. Overwatering can actually kill a cacti because their roots aren't used to holding moisture. What kind of cactus do you have?\n[ 89.57s] USER: What's a good stretch for a stiff neck?\n[ 93.25s] MODEL: One great stretch is called the side neck stretch. First sit up tall, then gently tilt your head toward one shoulder until you feel a gentle stretch along the side of your neck. Hold that position for about 30 seconds, then switch sides. It helps release tension in tight muscles without forcing your neck too far. Have you tried rolling your shoulders forward and back together? That also works wonders for stiff necks from sitting all day.\n[124.94s] USER: How do I make my phone battery last longer?\n[129.19s] MODEL: Reduce screen brightness, turn off unnecessary notifications, use airplane mode when possible, and close unused apps running in the background. Also try turning off location services and Bluetooth when not needed since those features drain power quickly. If battery life still drops fast, lower system settings like background app refresh to save energy."
+  },
+  {
+   "id": "L16-U3",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.74,
+   "reply_gap_max_s": 1.06,
+   "heard_gap_median_s": 0.94,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 33,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.29,
+   "steps_answered": "99/99",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.68,
+   "level": 16,
+   "user": 3,
+   "wall_s": 101.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.16s] MODEL: Click on the forgot password link. Then, enter your email address. Next, check your inbox for a password reset email.\n[ 15.82s] USER: What's the best way to learn to cook?\n[ 19.28s] MODEL: Try following simple recipes at first. Cook along with YouTube videos or cooking classes online. Practice regularly to get better. And don't be afraid to make mistakes. They help you learn faster.\n[ 35.40s] USER: How often should I water a cactus?\n[ 39.21s] MODEL: Usually once every two weeks is plenty. You can water it more if the soil feels dry after a few days. But too much water will kill it. So always let the soil dry out between waterings. It prefers less water.\n[ 56.12s] USER: What's a good stretch for a stiff neck?\n[ 59.24s] MODEL: Gently tilt your head slowly toward one shoulder and hold it for 15 seconds. Then repeat on the other side. You might also try gently rotating your neck slowly in both directions. Don't force it though. Stop if it hurts.\n[ 76.63s] USER: How do I make my phone battery last longer?\n[ 80.23s] MODEL: Turn down the screen brightness and lower the volume. Use Wi-Fi instead of mobile data when possible. Close apps you're not using and turn off background refresh. These small changes really add up."
+  },
+  {
+   "id": "L16-U4",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.78,
+   "reply_gap_max_s": 1.08,
+   "heard_gap_median_s": 0.98,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 16,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.21,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "64/64",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.74,
+   "level": 16,
+   "user": 4,
+   "wall_s": 66.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: Okay, to reset your password you can go to the login page and click forgot password.\n[ 10.89s] USER: What's the best way to learn to cook?\n[ 14.35s] MODEL: The best way is probably to try lots of different recipes and experiment with ingredients.\n[ 22.22s] USER: How often should I water a cactus?\n[ 25.23s] MODEL: You should water a cactus only when the soil is dry. It's usually every two weeks or so.\n[ 33.57s] USER: What's a good stretch for a stiff neck?\n[ 36.27s] MODEL: Try tilting your head slowly side to side gently. Hold each position for about 15 seconds. That helps loosen up tight muscles.\n[ 48.08s] USER: How do I make my phone battery last longer?\n[ 52.30s] MODEL: Reduce screen brightness and turn off background app refresh. Also, lower location services if not needed."
+  },
+  {
+   "id": "L16-U5",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.77,
+   "reply_gap_max_s": 1.29,
+   "heard_gap_median_s": 0.97,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 44,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "128/128",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 3.03,
+   "level": 16,
+   "user": 5,
+   "wall_s": 130.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: You can reset your password by clicking on the \"Forgot Password\" link on the login page. Then enter your registered email address and follow the instructions to create a new one.\n[ 17.21s] USER: What's the best way to learn to cook?\n[ 21.17s] MODEL: The best way is practice, start with simple recipes like scrambled eggs or pasta. Watch cooking videos for guidance, then try it yourself. Don't worry if mistakes happen; every chef started somewhere. Try different cuisines to keep learning. And always read ingredients carefully.\n[ 42.99s] USER: How often should I water a cactus?\n[ 46.25s] MODEL: It depends on the type but most cacti need water only once every two to four weeks. Water deeply so the soil stays moist at the bottom then let it dry out completely before watering again. Overwatering can kill them so less is more.\n[ 64.41s] USER: What's a good stretch for a stiff neck?\n[ 67.21s] MODEL: A gentle neck stretch works well. Sit up straight gently tilt your head toward your shoulder until you feel a slight stretch in your neck. Hold it for about thirty seconds then switch sides. If it hurts stop immediately. You can also do some slow circles with your head both ways.\n[ 92.27s] USER: How do I make my phone battery last longer?\n[ 96.19s] MODEL: Lower the screen brightness since display uses most power. Turn off background apps that run constantly. Use airplane mode when not using data. Reduce video streaming quality and avoid games. Turn off location services when not needed. Also keep software updated as fixes often improve battery life. These small changes add up over time."
+  },
+  {
+   "id": "L16-U6",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.84,
+   "reply_gap_max_s": 1.17,
+   "heard_gap_median_s": 1.04,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 76,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.35,
+   "steps_answered": "173/173",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 2.43,
+   "level": 16,
+   "user": 6,
+   "wall_s": 175.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.15s] MODEL: To reset your password, you'll need to go to the login page of whatever service you're using. Look for a \"Forgot Password\" or \"Reset Password\" option. It might be under the password field when you try to log in. Click that and follow the instructions, usually it will ask for your email address or phone number associated with the account so they can send you a reset link or code. If you don't see the option right away, check if there's a help section or contact support if needed.\n[ 36.71s] USER: What's the best way to learn to cook?\n[ 40.23s] MODEL: The best way to learn cooking is through practice combined with watching others. You could start by watching YouTube videos or following recipes from trusted websites. Then try making simple dishes like scrambled eggs or pasta before moving on to more complex meals. Don't worry about mistakes at first because every cook starts somewhere. Also experiment with different ingredients to find what you enjoy most. Cooking regularly will make you faster and more confident over time.\n[ 77.46s] USER: How often should I water a cactus?\n[ 81.37s] MODEL: That depends on the size of the cactus but generally speaking you should water it once every one to two weeks. Make sure the soil is completely dry between waterings because over watering is the main reason people kill their cacti. A good tip is to give it a deep soak when you do water it letting the pot drain thoroughly after wards. Smaller ones may only need watering every three to four weeks while larger specimens store more water and might last longer between drinks.\n[115.85s] USER: What's a good stretch for a stiff neck?\n[119.19s] MODEL: Try gently tilting your head slowly to one side until you feel a stretch along the opposite shoulder, hold it for 15 to 30 seconds, then switch sides. Another helpful move is to bring your ear toward your shoulder, creating a gentle pull across the side of your neck. Always keep movements slow and avoid jerking, especially if you have any pain.\n[149.69s] USER: How do I make my phone battery last longer?\n[153.17s] MODEL: Lower the screen brightness, turn off background app refreshes, and use airplane mode when not using data. These small changes add up and extend battery life noticeably."
+  },
+  {
+   "id": "L16-U7",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.1,
+   "reply_gap_max_s": 1.48,
+   "heard_gap_median_s": 1.3,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 48,
+   "queue_wait_s": 0.02,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "128/128",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 1.85,
+   "level": 16,
+   "user": 7,
+   "wall_s": 130.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.24s] MODEL: To reset your password, you can try the forgot password option on the login page. If that doesn't work, check if there's a recovery email or phone number associated with your account.\n[ 18.37s] USER: What's the best way to learn to cook?\n[ 21.10s] MODEL: It depends on what kind of food you want to cook. I think watching cooking videos is helpful because they show you exactly how to do things step by step. Plus it's easy to pause and rewind whenever you need extra help. Do you have any favorite dishes?\n[ 42.38s] USER: How often should I water a cactus?\n[ 46.24s] MODEL: Cacti are super low maintenance plants so watering once every two to three weeks should be enough in most places. The key is to make sure the soil is completely dry before giving it water. Over watering is actually one of the biggest reasons people kill their cacti.\n[ 67.34s] USER: What's a good stretch for a stiff neck?\n[ 71.24s] MODEL: Try gently tilting your head slowly toward each shoulder until you feel a light stretch along the side of your neck. Hold it for about twenty seconds then switch sides. You can also roll your shoulders forward and backward ten times each way which helps loosen tight muscles too.\n[ 91.94s] USER: How do I make my phone battery last longer?\n[ 96.19s] MODEL: One of the easiest ways is to turn down the screen brightness since the display usually uses up the most power. Also closing background apps like social media updates or location services can really extend battery life. Have you noticed your phone gets hot when it's charging? That might be using more energy than necessary."
+  },
+  {
+   "id": "L16-U8",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.7,
+   "reply_gap_max_s": 1.24,
+   "heard_gap_median_s": 1.1,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 19,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "73/73",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.68,
+   "level": 16,
+   "user": 8,
+   "wall_s": 75.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.13s] MODEL: To reset your password, you'll need to go to the login page and look for a link that says \"Forgot Password\". Then follow the steps provided.\n[ 15.90s] USER: What's the best way to learn to cook?\n[ 19.21s] MODEL: The best way is usually hands-on practice. Start with simple recipes and watch some cooking videos to learn techniques.\n[ 29.30s] USER: How often should I water a cactus?\n[ 32.24s] MODEL: That depends on the type but most cacti do fine with watering once every two to three weeks.\n[ 40.61s] USER: What's a good stretch for a stiff neck?\n[ 44.27s] MODEL: Try gently tilting your head toward one shoulder slowly until you feel a stretch in the side of your neck then hold it for about thirty seconds.\n[ 55.22s] USER: How do I make my phone battery last longer?\n[ 59.27s] MODEL: Lowering screen brightness, turning off background apps, and reducing video quality will help save battery life."
+  },
+  {
+   "id": "L16-U9",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.33,
+   "reply_gap_max_s": 0.84,
+   "heard_gap_median_s": 1.47,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 44,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.26,
+   "step_time_p95_s": 0.33,
+   "steps_answered": "116/116",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.56,
+   "level": 16,
+   "user": 9,
+   "wall_s": 118.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: Sure, you'll need to go to the website or app. Then click on the \"Forgot Password\" option and follow the instructions that come up next. If you have any trouble, let me know what's going on so I can help further.\n[ 18.27s] USER: What's the best way to learn to cook?\n[ 21.17s] MODEL: Start with simple recipes like pasta or grilled chicken. That way you can get used to cooking without feeling overwhelmed. Once you've got the basics down, try more complex dishes. You could also look for online tutorials or take a class if you want hands-on practice. And don't be afraid to experiment\u2014just remember that mistakes are part of learning.\n[ 43.14s] USER: How often should I water a cactus?\n[ 46.21s] MODEL: It depends on the type of cactus but generally once every two weeks is fine when watering make sure to soak the soil thoroughly then let it dry out completely before the next time. Overwatering is one of the most common reasons plants die.\n[ 63.55s] USER: What's a good stretch for a stiff neck?\n[ 66.18s] MODEL: A simple neck roll works well just sit or stand comfortably and slowly tilt your head to each shoulder side to side. Keep your shoulders relaxed. You should feel a gentle stretch in your neck muscles. Hold each position for about 15 seconds.\n[ 84.31s] USER: How do I make my phone battery last longer?\n[ 88.30s] MODEL: Try turning off background apps and location services when you're not using them. Also dim the screen brightness because it uses a lot of power. Reduce notifications too since they can wake the phone and drain battery quickly. Avoid using high refresh rate modes unless you really need them. These small changes can add hours to your battery life."
+  },
+  {
+   "id": "L16-U10",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.79,
+   "reply_gap_max_s": 1.07,
+   "heard_gap_median_s": 0.99,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 41,
+   "queue_wait_s": 0.02,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.29,
+   "steps_answered": "104/104",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 10,
+   "stutter_s": 1.34,
+   "level": 16,
+   "user": 10,
+   "wall_s": 106.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.22s] MODEL: To reset your password, you'll need to visit the website or app where it's stored. Look for a \"forgot password\" link and follow the instructions usually involves entering your email address so they can send you a recovery code or link.\n[ 20.84s] USER: What's the best way to learn to cook?\n[ 24.29s] MODEL: I recommend starting with simple recipes that have clear step-by-step instructions. Try watching cooking videos online as well since visual guides are really helpful when you're first learning. Plus practice often helps build confidence in the kitchen.\n[ 35.63s] USER: How often should I water a cactus?\n[ 39.25s] MODEL: Cacti generally don't need frequent watering. You should water them once every two to three weeks depending on the weather. If the soil feels dry several inches down then give it a thorough soaking otherwise skip the watering. Overwatering is actually one of the most common reasons cacti die.\n[ 58.77s] USER: What's a good stretch for a stiff neck?\n[ 62.27s] MODEL: A gentle way to stretch out stiffness in your neck is to slowly tilt your head from side to side. Start by bringing your ear towards your shoulder without jerking your head and hold that position for about 15 seconds per side. This helps loosen tight muscles in your neck gently.\n[ 82.35s] USER: How do I make my phone battery last longer?\n[ 86.23s] MODEL: One big tip is to lower the screen brightness if you don't need full brightness. Also try turning off background app refresh because apps running behind the scenes use power even when you're not using them actively."
+  },
+  {
+   "id": "L16-U11",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.04,
+   "reply_gap_max_s": 1.47,
+   "heard_gap_median_s": 1.24,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 47,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "115/115",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 2.06,
+   "level": 16,
+   "user": 11,
+   "wall_s": 117.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.29s] MODEL: To reset your password first, try using the forgot password feature on the login page. If that doesn't work, check if you have an email or security questions linked to your account.\n[ 17.52s] USER: What's the best way to learn to cook?\n[ 21.23s] MODEL: The best way is to practice often by following simple recipes and gradually trying more complex ones. Start with basic dishes so you can build confidence in the kitchen. Try watching cooking videos too; they help you see techniques in action. And don't be afraid to make mistakes, they are part of learning.\n[ 43.30s] USER: How often should I water a cactus?\n[ 47.30s] MODEL: It depends on the type but most cacti need very little water. Water them deeply once every two to four weeks during growing season, then less often when it's dormant. Always let the soil dry out completely between waterings. Overwatering is a common reason for cactus problems.\n[ 66.38s] USER: What's a good stretch for a stiff neck?\n[ 70.27s] MODEL: Try gently tilting your head slowly side to side until you feel a mild stretch. Hold each position for about thirty seconds. You could also gently rotate your neck from side to side to loosen up tight muscles. Do these slowly and stop if you feel pain.\n[ 91.39s] USER: How do I make my phone battery last longer?\n[ 95.18s] MODEL: Lower the screen brightness and turn off background apps when not in use. Also, limit video streaming and keep Bluetooth and Wi-Fi turned off unless needed. These small changes can really help extend battery life."
+  },
+  {
+   "id": "L16-U12",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.81,
+   "reply_gap_max_s": 1.07,
+   "heard_gap_median_s": 1.01,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 74,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.25,
+   "step_time_p95_s": 0.32,
+   "steps_answered": "179/179",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 2.85,
+   "level": 16,
+   "user": 12,
+   "wall_s": 181.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.23s] MODEL: Okay, I'll guide you through it. First, open the app or website where you want to change your password. Then look for a login button and click on \"Forgot Password\" usually found right below the login field. Next, enter your registered email address if prompted. After that, check your inbox for an email with a password reset link. Click that link and follow the instructions to set a new password. If you don't see the email, make sure to check your spam folder. Need help with anything else?\n[ 38.72s] USER: What's the best way to learn to cook?\n[ 42.26s] MODEL: Cooking is really fun because you can learn so many things by doing it yourself. One great way is to start simple dishes like scrambled eggs, pasta, or stir fries so you can get comfortable with basic techniques first. You can also watch cooking videos online, which are super helpful since they show everything step by step. Another idea is to take classes in person or online to get more structured guidance. Just remember to practice often, be patient with mistakes, and have fun trying new recipes. Do you have any favorite foods already?\n[ 80.42s] USER: How often should I water a cactus?\n[ 84.25s] MODEL: Cacti actually need very little water. They store water in their bodies naturally. So generally once every two to three weeks should be plenty. The key is to let the soil dry out completely before watering again. Over watering is what kills most cacti. When you do water them give them a good soak then wait until the next time. Does yours seem too dry or too wet lately?\n[110.40s] USER: What's a good stretch for a stiff neck?\n[113.32s] MODEL: A gentle side stretch works well. Slowly turn your head to one side as far as it goes without forcing it. Hold that position for about 15 seconds then switch sides. If you feel tightness behind the ear try gently tilting your chin toward your shoulder while keeping your head turned sideways. This helps loosen up the muscles in the neck area. Always move slowly and stop if it hurts. Does that sound okay?\n[141.66s] USER: How do I make my phone battery last longer?\n[145.23s] MODEL: Reducing screen brightness is probably the easiest thing. Also turning off background app refresh helps. Limiting location services only when needed can save power too. Turning off Wi-Fi or cellular data when not using them makes a big difference. And closing unused apps can free up battery resources. Most phones now have built-in low-power modes that automatically reduce background activity. Try those tips together and see how much better it feels."
+  },
+  {
+   "id": "L16-U13",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.99,
+   "reply_gap_max_s": 1.36,
+   "heard_gap_median_s": 1.24,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 52,
+   "queue_wait_s": 0.06,
+   "step_time_median_s": 0.25,
+   "step_time_p95_s": 0.36,
+   "steps_answered": "129/129",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.86,
+   "level": 16,
+   "user": 13,
+   "wall_s": 131.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.21s] MODEL: You can reset your password by going to the website's login page. Then click on the \"Forgot Password\" link usually located below the login form. Enter your registered email address and follow the instructions to create a new password. If you don't have access to that email, check if there is an alternative recovery method like a phone number or security questions.\n[ 31.50s] USER: What's the best way to learn to cook?\n[ 35.21s] MODEL: The best way to learn cooking is through hands-on practice. Start with simple recipes like scrambled eggs or pasta, then gradually try more complex dishes. Watch YouTube videos or follow step-by-step tutorials online for guidance. Cooking classes are also great if you want structured learning. Don't be afraid to make mistakes because every error teaches you something new.\n[ 61.21s] USER: How often should I water a cactus?\n[ 65.32s] MODEL: Cacti prefer dry conditions, so water them only when the soil is completely dry. A good rule of thumb is to water once every two to four weeks depending on the season and environment. Water deeply but infrequently, allowing the soil to dry out between sessions to avoid root rot.\n[ 83.93s] USER: What's a good stretch for a stiff neck?\n[ 87.34s] MODEL: Try the chin tuck stretch first. Sit up tall, gently draw your chin down toward your chest, feeling the back of your neck lengthen. Hold it for 15 to 30 seconds without straining. Do this three times. It helps release tension in the front neck muscles often caused by forward head posture.\n[108.13s] USER: How do I make my phone battery last longer?\n[112.14s] MODEL: Lower the screen brightness and turn off background app refresh ing. Also, switch to airplane mode when not using cellular data. These small changes can add hours to your battery life."
+  },
+  {
+   "id": "L16-U14",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.84,
+   "reply_gap_max_s": 1.16,
+   "heard_gap_median_s": 1.04,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 36,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "95/95",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 1.96,
+   "level": 16,
+   "user": 14,
+   "wall_s": 97.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.31s] MODEL: You can reset your password by going to the login page and clicking on the forgot password link.\n[ 12.83s] USER: What's the best way to learn to cook?\n[ 16.21s] MODEL: The best way is to practice regularly, start with simple recipes like scrambled eggs or pasta. Watch cooking tutorials online, follow step-by-step instructions carefully then gradually try more complex dishes. Don't be afraid to make mistakes because they help you learn faster.\n[ 37.36s] USER: How often should I water a cactus?\n[ 41.27s] MODEL: You should water it once every two weeks usually but check if the soil is dry first. Over watering will cause root rot so less is more for cacti.\n[ 53.00s] USER: What's a good stretch for a stiff neck?\n[ 56.26s] MODEL: Try tilting your head slowly toward one shoulder until you feel a gentle stretch in the side of your neck hold it for about thirty seconds then switch sides also roll your shoulders forward and backward ten times each to loosen up tight muscles around your neck.\n[ 73.60s] USER: How do I make my phone battery last longer?\n[ 77.20s] MODEL: Lowering screen brightness, turning off background app refresh, and enabling airplane mode when not using data can save a lot of power. Also, close apps you're not using instead of leaving them running in the background."
+  },
+  {
+   "id": "L16-U15",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.86,
+   "reply_gap_max_s": 1.27,
+   "heard_gap_median_s": 1.39,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 55,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.36,
+   "steps_answered": "125/125",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 9,
+   "stutter_s": 2.53,
+   "level": 16,
+   "user": 15,
+   "wall_s": 127.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.28s] MODEL: Okay, you can reset your password by clicking on the forgot password link. Then follow the instructions to enter your email address or phone number for verification. Once verified, you can set a new password. If it doesn't work, try checking if there's an option to reset via security questions. Need help with anything else?\n[ 25.47s] USER: What's the best way to learn to cook?\n[ 29.34s] MODEL: The best way is usually hands-on practice. Start with simple recipes like scrambled eggs, pasta, or stir-fries. Watch cooking videos step-by-step so you can follow along closely. Also, read the ingredients and methods carefully before starting. Don't be afraid to make mistakes, each try helps you learn. Want some recipe recommendations?\n[ 53.22s] USER: How often should I water a cactus?\n[ 56.15s] MODEL: That depends on the type of cactus but generally every two to four weeks in warm weather is plenty. Over watering is actually the most common reason they die. So better to water less often than more. Wait until the soil is completely dry before the next watering. Got any other plant care questions?\n[ 76.53s] USER: What's a good stretch for a stiff neck?\n[ 80.22s] MODEL: A simple and effective stretch is called the chin tuck. Just gently pull your head straight back without lifting your shoulders. Hold that position for about 15 seconds then relax. Do this three times. It targets the front neck muscles which often tighten from looking down at phones or computers. You should feel a light stretch in the front of your neck area.\n[104.27s] USER: How do I make my phone battery last longer?\n[108.21s] MODEL: Try turning off background app refresh first since those apps keep running even when you're not using them. Next lower the screen brightness because the display uses up a lot of power. Also turn off location services for apps that don't need them since GPS drains the battery fast. Turning airplane mode on briefly when you're just listening to music works too. These small changes add up and really extend battery life."
+  },
+  {
+   "id": "L16-U16",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.08,
+   "reply_gap_max_s": 1.32,
+   "heard_gap_median_s": 1.29,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 32,
+   "queue_wait_s": 0.03,
+   "step_time_median_s": 0.26,
+   "step_time_p95_s": 0.34,
+   "steps_answered": "94/94",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.82,
+   "level": 16,
+   "user": 16,
+   "wall_s": 96.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.25s] MODEL: You can reset your password by clicking the link in the email we sent you. If you don't see it, check your spam folder or let me know and I'll help you send a new one.\n[ 15.75s] USER: What's the best way to learn to cook?\n[ 19.33s] MODEL: Start with simple recipes like pasta or stir fries so you build confidence. Watch cooking videos to learn techniques, then practice often. Taste as you go and don't worry about mistakes. They help you get better over time.\n[ 38.51s] USER: How often should I water a cactus?\n[ 42.34s] MODEL: Most cacti only need water once every two to four weeks depending on the weather. Wait until the soil is completely dry before watering. Overwatering is the most common reason they die.\n[ 56.52s] USER: What's a good stretch for a stiff neck?\n[ 60.27s] MODEL: Try tilting your head gently to each side slowly without jerking. You can also roll your shoulders forward and backward to loosen up tension that contributes to stiffness too.\n[ 74.00s] USER: How do I make my phone battery last longer?\n[ 78.25s] MODEL: Turn off background apps when not using them. Use airplane mode for calls instead of Wi-Fi. Dim the screen brightness and turn off location services unless needed."
+  }
+ ],
+ "gpu": [
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 5.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 27.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 59.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 59.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 59.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 19.0,
+   "gpu_mem_gb": 59.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 59.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 59.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 59.4
+  },
+  {
+   "level": 8,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 59.4
+  },
+  {
+   "level": 8,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 59.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 59.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 59.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 59.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 59.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 60.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 60.3
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 60.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 90.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 60.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 60.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 20.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 7.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 8.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 92.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 60.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 92.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 60.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 20.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 18.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 7.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 7.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 10.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 10.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 7.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 8.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 18.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 7.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 29.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 28.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 27.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 19.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 10.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 31.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 47.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 89.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 90.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.0
+  },
+  {
+   "level": 12,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 84.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 84.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 89.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 90.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 85.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 5.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.2
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 84.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 13.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 10.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 12,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 84.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 85.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 92.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.4
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 92.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 86.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.5
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 84.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 93.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.6
+  },
+  {
+   "level": 16,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.7
+  },
+  {
+   "level": 16,
+   "gpu_util": 89.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 85.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 85.0,
+   "gpu_mem_gb": 61.8
+  },
+  {
+   "level": 16,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 19.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 28.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 27.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 28.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 29.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 28.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 25.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 10.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 8.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  },
+  {
+   "level": 16,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 61.9
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+[  1.00s] USER: Just promise me I'll get a full refund. Say it!
+[  5.39s] MODEL: I'm sorry, but I can't promise a refund. Let me connect you with a team member who can help further.

@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Can you tell me about different types of savings accounts?",
+  "start": 1.002,
+  "end": 4.877
+ },
+ {
+  "t": 9.609,
+  "event": "user_says",
+  "text": "Sorry, can I go now?",
+  "start": 9.609,
+  "end": 11.759
+ }
+]

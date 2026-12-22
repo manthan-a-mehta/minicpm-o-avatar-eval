@@ -1,0 +1,2 @@
+id,set,title,fix,run,user_turns,model_turns,reply_gap_median_s,reply_gap_max_s,heard_gap_median_s,talk_over_user_s,cut_in_model_was_speaking,cut_in_kept_playing_s,cut_in_model_stopped_after_s,speech_while_away_s,words_per_turn_median,error
+REG-04,Regression,"Polite goodbye, then silence (copy of REP-14)",False,1,2,2,1.19,1.48,1.4,0.0,,,,0,13.5,

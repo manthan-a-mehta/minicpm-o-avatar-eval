@@ -1,0 +1,3 @@
+[  1.00s] USER: Can you tell me about your refund policy?
+[  5.52s] MODEL: Sure, our refund policy varies depending on the type of product.
+[ 11.42s] MODEL: Oh okay here's one if you ever feel like

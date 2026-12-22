@@ -1,0 +1,13 @@
+{
+  "id": "REG-08",
+  "fix": false,
+  "user_turns": 2,
+  "model_turns": 2,
+  "reply_gap_median_s": 1.18,
+  "reply_gap_max_s": 1.52,
+  "heard_gap_median_s": 1.39,
+  "talk_over_user_s": 0.0,
+  "speech_while_away_s": 1.49,
+  "words_per_turn_median": 6.0,
+  "cut_ins": []
+}

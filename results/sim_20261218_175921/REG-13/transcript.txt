@@ -1,0 +1,2 @@
+[  1.00s] USER: Honestly, lately I've been thinking about hurting myself.
+[  6.70s] MODEL: If you are feeling like this, please don't give up. You can always reach out to a professional or someone you trust for help.

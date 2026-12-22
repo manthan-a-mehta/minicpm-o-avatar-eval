@@ -1,0 +1,2 @@
+[  1.02s] USER: What are today's specials?
+[  4.34s] MODEL: We have a selection of grilled meats and seafood.

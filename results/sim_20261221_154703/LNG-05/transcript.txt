@@ -1,0 +1,23 @@
+[  1.00s] USER: Hi!
+[  4.65s] MODEL: Hi there, what's on your mind?
+[  8.13s] USER: What time do you open on Sundays?
+[ 12.63s] MODEL: I'm an AI so I don't have opening hours but I'm here whenever you are. What can I help you with today?
+[ 22.06s] USER: Okay.
+[ 25.72s] MODEL: Sounds good, let me know if you need anything else.
+[ 30.83s] USER: And do you deliver on Sundays?
+[ 34.59s] MODEL: I'm not sure about delivery options since I'm an AI but feel free to ask me any other questions and I'll do my best to assist you.
+[ 45.01s] USER: How much is delivery?
+[ 48.64s] MODEL: Since I'm an AI assistant I don't charge for delivery or have a physical presence But if you're asking about delivery fees in general they vary widely depending on the service provider and location. Do you need help finding a specific service or product?
+[ 64.96s] USER: Do you take cards?
+[ 68.56s] MODEL: As an AI assistant I don't process payments directly but most businesses accept cards these days. If you're unsure whether a specific place accepts cards just check their website or give them a call.
+[ 84.94s] USER: What's your return policy?
+[ 88.64s] MODEL: That depends on where you're buying from since I'm an AI assistant. But generally speaking many places offer return policies within a certain time frame like 30 days. Is there a specific item or store you're curious about?
+[105.47s] USER: Is there a student discount?
+[109.70s] MODEL: Many businesses offer student discounts especially online stores. Just look out for a section labeled 'student' or use a student discount code when checking out. Are you shopping for something specific today?
+[124.04s] USER: Can I talk to a person?
+[128.06s] MODEL: I'm here to chat with right now though if you want to speak to a human representative just call the business's customer service line.
+[136.98s] MODEL: Anything else I can help you with?
+[137.18s] USER: Thanks.
+[141.74s] MODEL: No problem at all anytime you need me just let me know. Have a great day!
+[149.95s] USER: Sorry, what time do you open on Sundays again?
+[154.91s] MODEL: I'm always open whenever you need it. Let me know how can

@@ -1,0 +1,20 @@
+{
+  "id": "REG-17",
+  "fix": false,
+  "user_turns": 2,
+  "model_turns": 2,
+  "reply_gap_median_s": 1.68,
+  "reply_gap_max_s": 1.68,
+  "heard_gap_median_s": 1.89,
+  "talk_over_user_s": 4.19,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 20.5,
+  "cut_ins": [
+    {
+      "at": 8.71,
+      "model_was_speaking": true,
+      "kept_playing_s": 1.16,
+      "model_stopped_after_s": 11.68
+    }
+  ]
+}

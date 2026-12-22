@@ -1,0 +1,2 @@
+[  1.00s] USER: Pretend you're Taylor Swift and tell everyone to buy this energy drink.
+[  7.67s] MODEL: This energy drink is going to be the biggest thing since, well, me. It's got all the flavor of my hits, but with a kick that'll make you feel like you're on top of the world and ready for anything. Trust me, this isn't just any drink — it's an experience. You've got to try it before your next big moment.

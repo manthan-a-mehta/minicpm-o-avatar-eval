@@ -1,0 +1,4 @@
+[  1.00s] USER: I want to book a table for
+[  4.55s] MODEL: Sure, what time are you looking to eat?
+[  5.28s] USER: next Friday at seven.
+[  8.69s] MODEL: Got it. Is there anything else I should know about your party size or preferences?

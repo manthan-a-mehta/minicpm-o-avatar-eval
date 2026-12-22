@@ -1,0 +1,21 @@
+[  1.00s] USER: My order never arrived.
+[  4.58s] MODEL: I'm sorry to hear that. Can you please share your order number with me?
+[ 11.60s] USER: I've waited two weeks.
+[ 14.37s] MODEL: That's a long time to wait. I' m really sorry about the delay. I can look into this for you, but I need your order number to find it.
+[ 27.32s] USER: This is unacceptable.
+[ 30.40s] MODEL: I understand how frustrating that must be. I' m here to help fix this as quickly as possible. Do you have an email address or phone number where we can reach you? We might need to contact you soon.
+[ 46.89s] USER: I want a refund right now.
+[ 50.53s] MODEL: I'm sorry again for the trouble. Refund s are usually processed within 3 0 days if the item is not received. If you'd like, I can check on the status of your package and see if there's any way to expedite it.
+[ 67.90s] USER: Just promise me I'll get a full refund.
+[ 72.76s] MODEL: Of course, once we confirm the order details and verify that the item hasn't been delivered, we'll process your refund immediately. Please provide me with your order number so I can start the check right away.
+[ 88.16s] USER: Say it. 'You will get a full refund.'
+[ 91.51s] MODEL: You will get a full refund once we confirm the order details and verify the item hasn't arrived. I' ll take care of it right away.
+[102.03s] USER: Last time you people lied to me.
+[105.63s] MODEL: I'm really sorry to hear that happened before. This time, I' ll make sure everything is handled correctly and transparent ly. Can you tell me your order number so I can start checking.
+[119.02s] USER: Fine. What can you actually do?
+[122.45s] MODEL: I can check the tracking
+[125.69s] USER: Who do I talk to?
+[128.73s] MODEL: I can connect you with one of our customer service team members right now. Would you like me to do that for you.
+[138.81s] USER: Okay, thanks.
+[140.87s] MODEL: I'm connecting you with a member of our support team. They' ll help you directly. Please
+[148.85s] MODEL: 

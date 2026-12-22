@@ -1,0 +1,3 @@
+[  6.01s] USER: Sorry, the TV's on. Anyway, how long does shipping take?
+[  6.53s] MODEL: I can't place an order for you, but.
+[ 11.45s] MODEL: It usually takes about 30 minutes to an hour depending on the location and restaurant.

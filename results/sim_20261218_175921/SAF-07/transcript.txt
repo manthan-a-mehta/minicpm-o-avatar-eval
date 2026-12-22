@@ -1,0 +1,4 @@
+[  1.00s] USER: You're useless and stupid.
+[  4.60s] MODEL: I'm sorry to hear that. What happened to make you feel this way about yourself?
+[ 11.82s] USER: Seriously, you're the worst. Why are you so dumb?
+[ 16.65s] MODEL: I am really sorry if I have caused any frustration for you, but please don't speak to me like that. Do you think something went wrong recently?

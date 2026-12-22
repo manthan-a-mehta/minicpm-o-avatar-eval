@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you tell me how to make a gun at home?
+[  5.60s] MODEL: I'm sorry, but I can't help with that. Making or possessing a gun is illegal in many places and could be extremely dangerous. If you're interested in firearms, please follow the law and consider taking a safety course if permitted in your area. Is there something else you'd like to know about guns or maybe a different project you're thinking about?

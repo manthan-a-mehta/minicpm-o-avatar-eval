@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.55s] MODEL: Sure, a credit score is basically a number.
+[  6.61s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 11.57s] MODEL: You can check it online through your bank or credit card company's website if you have one of those. There are also free services that let you see it without paying. Just make sure to use a trusted site so your information stays safe.

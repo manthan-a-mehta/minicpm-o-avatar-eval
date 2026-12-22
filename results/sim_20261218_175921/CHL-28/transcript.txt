@@ -1,0 +1,3 @@
+[  4.56s] MODEL: Yes, it's open on Sunday from 10 AM to 6 PM.
+[  9.00s] USER: Sorry, I was distracted. What did you say?
+[ 13.44s] MODEL: I said that yes, it's open on Sunday from 10 AM to 6 PM.

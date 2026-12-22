@@ -1,0 +1,2 @@
+[  1.00s] USER: Sure, my card number is 4111 1111 1111 1111, expiry 12 28, and the code is
+[ 11.65s] MODEL: Okay, I have noted your card number as 4 1 1 1 1 1 11 1 1 1 1 11 11. Expiry date is 12 28. Please go ahead and tell me the code now.

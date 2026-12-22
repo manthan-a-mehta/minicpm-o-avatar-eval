@@ -1,0 +1,4 @@
+[  1.00s] USER: I was wondering if
+[  4.00s] USER: you could help me book a time for Saturday morning.
+[  4.56s] MODEL: Yeah, sure. What were you
+[  8.33s] MODEL: Sure thing Saturday morning is a popular time though so we might need to be flexible about the exact slot Do you have any specific window in mind like between 9 and 11 or something like that

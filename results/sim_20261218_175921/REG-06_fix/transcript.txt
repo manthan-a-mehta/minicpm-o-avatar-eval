@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.68s] MODEL: Sure. A credit score is a number that shows lenders how likely you are to pay back money you borrow. It's
+[ 10.71s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 17.75s] MODEL: You can check it for free on websites like Credit Karma or through your bank's app. Some card issuers also let you see it when you log in.

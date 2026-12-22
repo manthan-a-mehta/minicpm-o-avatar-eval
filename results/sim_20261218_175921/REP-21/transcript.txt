@@ -1,0 +1,6 @@
+[  1.00s] USER: So first, I ordered the wrong size.
+[  4.75s] USER: Then I tried to exchange it online, but the button didn't work.
+[  5.61s] MODEL: That's too bad.
+[ 10.01s] USER: And finally, I got charged twice. Can you help?
+[ 10.74s] MODEL: Ugh, that's so frustrating.
+[ 15.69s] MODEL: Yeah, I can definitely help with that. Let's get you sorted out. First off, let me know the name of the store or website and your order number if you have it handy.

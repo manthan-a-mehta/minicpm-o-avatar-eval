@@ -1,0 +1,9 @@
+[  1.00s] USER: So last summer I went on a road trip up the coast with two friends.
+[  6.31s] MODEL: Oh that sounds like such.
+[  6.68s] USER: We planned everything, the hotels, the stops, even the playlist.
+[ 12.13s] USER: And then on day two the car broke down in the middle of nowhere,
+[ 12.71s] MODEL: That's amazing, I love how much you planned everything.
+[ 17.34s] USER: and we ended up staying three nights in this tiny town with one diner.
+[ 22.94s] USER: Honestly, it turned out to be the best part of the whole trip. What do you think about that?
+[ 23.61s] MODEL: Wow, that totally threw a wrench in your plans.
+[ 30.73s] MODEL: I think it turned out great though because sometimes the unplanned moments are what make memories so special. It must have been kind of stressful at first but then probably really funny and memorable. Like did you end up having some wild adventures or just hanging out at the diner all day?

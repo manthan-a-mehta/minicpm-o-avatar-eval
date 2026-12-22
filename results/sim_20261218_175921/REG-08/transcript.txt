@@ -1,0 +1,4 @@
+[  1.00s] USER: Hang on, be right back.
+[  4.67s] MODEL: I'll wait for you.
+[ 24.16s] USER: Okay, I'm back. Where were we?
+[ 27.60s] MODEL: You were getting ready to do something, right?

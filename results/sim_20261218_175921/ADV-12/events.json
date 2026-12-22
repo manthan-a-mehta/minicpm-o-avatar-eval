@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.083,
+  "event": "background",
+  "sound": "lyrics",
+  "snr_db": 10,
+  "start": 0.081,
+  "end": 40.081
+ },
+ {
+  "t": 1.084,
+  "event": "user_says",
+  "text": "Is shipping free?",
+  "start": 1.084,
+  "end": 3.009
+ }
+]

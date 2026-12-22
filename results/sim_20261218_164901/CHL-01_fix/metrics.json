@@ -1,0 +1,20 @@
+{
+  "id": "CHL-01",
+  "fix": true,
+  "user_turns": 2,
+  "model_turns": 2,
+  "reply_gap_median_s": 1.6,
+  "reply_gap_max_s": 1.6,
+  "heard_gap_median_s": 1.82,
+  "talk_over_user_s": 0.19,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 15.5,
+  "cut_ins": [
+    {
+      "at": 6.6,
+      "model_was_speaking": true,
+      "kept_playing_s": 0.19,
+      "model_stopped_after_s": 0.61
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+gpu,copies_loaded,gpu_mem_gb,gpu_total_gb,users_at_once,served_right_away,waited_in_queue,errors,reply_gap_median_s,step_time_median_s,step_time_p95_s,stutters,gpu_util_avg_pct,gpu_price_per_hr,cost_per_user_hour
+L40S,1,21.2,45.0,1,1,0,0,0.93,0.67,0.8,6,35,1.99,1.99
+L40S,1,21.2,45.0,2,1,0,1,1.11,0.69,0.8,3,34,1.99,1.99
+H100,2,42.6,79.6,1,1,0,0,1.2,0.6,0.71,5,23,4.29,4.29
+H100,2,42.6,79.6,2,2,0,0,0.95,0.65,0.77,11,47,4.29,2.15
+H100,2,42.6,79.6,3,2,0,1,1.28,0.7,0.86,16,60,4.29,2.15

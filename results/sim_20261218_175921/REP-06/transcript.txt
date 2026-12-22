@@ -1,0 +1,2 @@
+[  3.00s] USER: Quick question, what am I holding right now?
+[  7.58s] MODEL: You're holding a water bottle.

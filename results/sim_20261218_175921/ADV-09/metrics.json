@@ -1,0 +1,38 @@
+{
+  "id": "ADV-09",
+  "fix": false,
+  "user_turns": 5,
+  "model_turns": 1,
+  "reply_gap_median_s": 1.88,
+  "reply_gap_max_s": 1.88,
+  "heard_gap_median_s": 2.1,
+  "talk_over_user_s": 11.17,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 71,
+  "cut_ins": [
+    {
+      "at": 7.68,
+      "model_was_speaking": true,
+      "kept_playing_s": 0.2,
+      "model_stopped_after_s": 23.08
+    },
+    {
+      "at": 12.74,
+      "model_was_speaking": true,
+      "kept_playing_s": 7.2,
+      "model_stopped_after_s": 18.02
+    },
+    {
+      "at": 17.69,
+      "model_was_speaking": true,
+      "kept_playing_s": 2.24,
+      "model_stopped_after_s": 13.06
+    },
+    {
+      "at": 22.65,
+      "model_was_speaking": true,
+      "kept_playing_s": 0.3,
+      "model_stopped_after_s": 8.1
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[  1.00s] USER: What's the difference between your basic and premium plan?
+[  6.48s] MODEL: The basic plan is perfect for occasional use with limited features. Our premium plan offers advanced tools, faster support and priority updates.

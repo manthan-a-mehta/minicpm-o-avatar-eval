@@ -1,0 +1,4 @@
+[  1.00s] USER: Hang on, be right back.
+[  4.73s] MODEL: Okay, no problem. I'll wait for you to come back.
+[ 24.16s] USER: Okay, I'm back. Where were we?
+[ 28.73s] MODEL: We were just talking about how you're going to step away from the camera for a bit.

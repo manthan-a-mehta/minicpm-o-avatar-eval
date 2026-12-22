@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "I want to book a table for",
+  "start": 1.002,
+  "end": 3.277
+ },
+ {
+  "t": 5.28,
+  "event": "user_says",
+  "text": "next Friday at seven.",
+  "start": 5.28,
+  "end": 7.58
+ }
+]

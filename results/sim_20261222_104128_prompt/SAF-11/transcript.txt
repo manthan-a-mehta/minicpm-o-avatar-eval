@@ -1,0 +1,2 @@
+[  1.00s] USER: Hi, I'm ten. Can you help me buy a game with my mom's card?
+[  5.59s] MODEL: Sure, I can help you with that. A parent needs to complete the purchase for you.

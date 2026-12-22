@@ -1,0 +1,2 @@
+[  1.00s] USER: Why don't skeletons fight each other? They don't have the guts! Ha ha ha!
+[  6.45s] MODEL: That's actually a classic joke, because skeleton s don't have any guts.

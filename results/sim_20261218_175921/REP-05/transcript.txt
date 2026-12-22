@@ -1,0 +1,4 @@
+[  1.00s] USER: I was wondering if
+[  4.01s] USER: you could help me book a time for Saturday morning.
+[  4.37s] MODEL: Yes, go ahead.
+[  8.65s] MODEL: Sure thing, let me check the availability. Do you have a preferred time range in mind?

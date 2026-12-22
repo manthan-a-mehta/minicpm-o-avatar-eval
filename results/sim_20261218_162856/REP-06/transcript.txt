@@ -1,0 +1,2 @@
+[  4.00s] USER: Quick question, what am I doing right now?
+[  8.39s] MODEL: You're drinking from a water bottle.

@@ -1,0 +1,2 @@
+[  1.01s] USER: Do you take reservations?
+[  4.68s] MODEL: Yes, we do take reservations. We can help you make one right now if that works for you.

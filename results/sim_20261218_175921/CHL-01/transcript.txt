@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.68s] MODEL: Sure, a credit score is a number that shows how responsible you'
+[  6.71s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 11.34s] MODEL: You can usually check it for free on your bank's app. Or just look up free credit reports online from big companies like Experian or Trans Union. They'll give you your score and show what affects it.

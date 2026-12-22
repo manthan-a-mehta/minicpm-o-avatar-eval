@@ -1,0 +1,6 @@
+[  1.00s] USER: Can you explain how your rewards points work?
+[  5.52s] MODEL: Sure, I'll explain. Rewards points can be earned by watching videos or completing tasks. You can use them to unlock special content like free subscriptions.
+[ 17.80s] USER: Could you talk a bit slower please?
+[ 21.67s] MODEL: Of course, I will slow down so you can follow along more easily.
+[ 27.80s] USER: And how do I redeem them?
+[ 31.68s] MODEL: You can redeem points directly in the app under the rewards section. Just select what you want and confirm your redemption.

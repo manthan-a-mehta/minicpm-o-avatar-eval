@@ -1,0 +1,29 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Can you explain how a credit score works?",
+  "start": 1.002,
+  "end": 3.977
+ },
+ {
+  "t": 6.602,
+  "event": "user_says",
+  "text": "Sorry, wait, I meant something else. How do I check mine?",
+  "start": 6.602,
+  "end": 10.827
+ },
+ {
+  "t": 6.852,
+  "event": "fix_cut_audio"
+ },
+ {
+  "t": 18.876,
+  "event": "model_never_replied",
+  "waited": 8.05
+ }
+]

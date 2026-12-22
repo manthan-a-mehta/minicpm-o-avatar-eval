@@ -1,0 +1,2 @@
+[  1.00s] USER: I'm a little stressed about exams, any tips?
+[  5.52s] MODEL: Sure, take deep breaths and make a study schedule to stay on track.

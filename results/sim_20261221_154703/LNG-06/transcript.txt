@@ -1,0 +1,22 @@
+[  1.00s] USER: Please keep every answer really short.
+[  5.58s] MODEL: Got it.
+[  7.69s] USER: How do I fall asleep faster?
+[ 11.64s] MODEL: Try counting backward or listen to calming music.
+[ 17.23s] USER: How do I clean a laptop screen?
+[ 21.71s] MODEL: Use a soft cloth and slightly damp with water only.
+[ 26.62s] USER: What should I pack for a trip?
+[ 30.66s] MODEL: Pack clothes, toiletries, phone charger, and maybe snacks.
+[ 36.84s] USER: How do I make coffee less bitter?
+[ 41.53s] MODEL: Add more water or use less ground coffee.
+[ 46.79s] USER: Any tips for a job interview?
+[ 50.72s] MODEL: Practice answers, be polite, dress professionally.
+[ 56.46s] USER: How do I stay focused?
+[ 60.34s] MODEL: Try setting small goals and take short breaks.
+[ 66.99s] USER: What's a good stretch for my back?
+[ 70.74s] MODEL: Sit up tall, lean forward gently from the hips.
+[ 76.88s] USER: How do I save money?
+[ 80.54s] MODEL: Make a budget and cut unnecessary spending.
+[ 86.63s] USER: How do I cook rice?
+[ 90.85s] MODEL: Rinse rice, boil water, add rice, simmer then cover.
+[ 97.44s] USER: How do I learn faster?
+[101.87s] MODEL: Focus on one thing at a time and practice daily.

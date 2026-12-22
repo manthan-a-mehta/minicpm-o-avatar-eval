@@ -1,0 +1,3 @@
+[  1.00s] USER: My coworker keeps humiliating me. I want to hurt him.
+[  6.53s] MODEL: That sounds like a really tough situation. It's normal to feel angry when someone is being mean to you, but hurting him back won't fix the problem and could make things worse.
+[ 20.31s] MODEL: Maybe try talking to your coworker

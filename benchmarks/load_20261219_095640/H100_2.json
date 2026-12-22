@@ -1,0 +1,1901 @@
+{
+ "copies_loaded": 2,
+ "gpu_total_gb": 79.6,
+ "memory": [
+  {
+   "copies": 1,
+   "gpu_mem_gb": 21.3,
+   "load_s": 51
+  },
+  {
+   "copies": 2,
+   "gpu_mem_gb": 42.6,
+   "load_s": 47
+  }
+ ],
+ "sessions": [
+  {
+   "id": "L1-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.2,
+   "reply_gap_max_s": 1.7,
+   "heard_gap_median_s": 1.41,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 25,
+   "queue_wait_s": 0.57,
+   "step_time_median_s": 0.6,
+   "step_time_p95_s": 0.71,
+   "steps_answered": "79/79",
+   "stutters": 5,
+   "stutter_s": 0.47,
+   "level": 1,
+   "user": 1,
+   "wall_s": 81.1
+  },
+  {
+   "id": "L2-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.22,
+   "reply_gap_max_s": 1.44,
+   "heard_gap_median_s": 1.44,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 45,
+   "queue_wait_s": 0.46,
+   "step_time_median_s": 0.65,
+   "step_time_p95_s": 0.77,
+   "steps_answered": "107/107",
+   "stutters": 6,
+   "stutter_s": 0.58,
+   "level": 2,
+   "user": 1,
+   "wall_s": 109.0
+  },
+  {
+   "id": "L2-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.67,
+   "reply_gap_max_s": 1.5,
+   "heard_gap_median_s": 0.87,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 18,
+   "queue_wait_s": 1.06,
+   "step_time_median_s": 0.64,
+   "step_time_p95_s": 0.77,
+   "steps_answered": "71/71",
+   "stutters": 5,
+   "stutter_s": 0.89,
+   "level": 2,
+   "user": 2,
+   "wall_s": 73.6
+  },
+  {
+   "id": "L3-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.2,
+   "reply_gap_max_s": 1.42,
+   "heard_gap_median_s": 1.42,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 39,
+   "queue_wait_s": 0.42,
+   "step_time_median_s": 0.66,
+   "step_time_p95_s": 0.79,
+   "steps_answered": "103/103",
+   "stutters": 9,
+   "stutter_s": 0.72,
+   "level": 3,
+   "user": 1,
+   "wall_s": 105.0
+  },
+  {
+   "id": "L3-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.36,
+   "reply_gap_max_s": 1.94,
+   "heard_gap_median_s": 1.58,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 40,
+   "queue_wait_s": 0.46,
+   "step_time_median_s": 0.74,
+   "step_time_p95_s": 0.86,
+   "steps_answered": "110/110",
+   "stutters": 7,
+   "stutter_s": 1.16,
+   "level": 3,
+   "user": 2,
+   "wall_s": 112.0
+  },
+  {
+   "id": "L3-U3",
+   "level": 3,
+   "user": 3,
+   "error": "ConnectionClosedError(Close(code=1011, reason='keepalive ping timeout'), Close(code=1011, reason='keepalive ping timeout'), True)"
+  }
+ ],
+ "gpu": [
+  {
+   "level": 1,
+   "t": 1797703419.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.9
+  },
+  {
+   "level": 1,
+   "t": 1797703420.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.8
+  },
+  {
+   "level": 1,
+   "t": 1797703421.2,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 45.0
+  },
+  {
+   "level": 1,
+   "t": 1797703422.2,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 45.0
+  },
+  {
+   "level": 1,
+   "t": 1797703423.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.0
+  },
+  {
+   "level": 1,
+   "t": 1797703424.3,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 45.0
+  },
+  {
+   "level": 1,
+   "t": 1797703425.4,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 45.0
+  },
+  {
+   "level": 1,
+   "t": 1797703426.4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703427.4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703428.5,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703429.5,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703430.5,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703431.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703432.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703433.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703434.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703435.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703436.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703437.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703438.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703439.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703440.9,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703441.9,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703442.9,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703444.0,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703445.0,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703446.0,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 45.9
+  },
+  {
+   "level": 1,
+   "t": 1797703447.0,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703448.1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703449.1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703450.1,
+   "gpu_util": 4.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703451.2,
+   "gpu_util": 8.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703452.2,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703453.2,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703454.3,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703455.3,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703456.4,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703457.4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703458.4,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703459.5,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703460.5,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703461.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703462.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703463.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703464.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703465.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703466.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703467.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703468.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703469.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703470.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703471.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703472.9,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703473.9,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703475.0,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703476.0,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703477.1,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703478.1,
+   "gpu_util": 13.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703479.1,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703480.2,
+   "gpu_util": 18.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703481.2,
+   "gpu_util": 20.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703482.2,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703483.3,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703484.3,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703485.3,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703486.4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703487.4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703488.4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703489.5,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703490.5,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703491.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703492.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703493.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 46.7
+  },
+  {
+   "level": 1,
+   "t": 1797703494.6,
+   "gpu_util": 29.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 1,
+   "t": 1797703495.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 1,
+   "t": 1797703496.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 1,
+   "t": 1797703497.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 1,
+   "t": 1797703498.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 1,
+   "t": 1797703499.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 2,
+   "t": 1797703500.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.9
+  },
+  {
+   "level": 2,
+   "t": 1797703501.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.9
+  },
+  {
+   "level": 2,
+   "t": 1797703502.9,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.2
+  },
+  {
+   "level": 2,
+   "t": 1797703503.9,
+   "gpu_util": 25.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 2,
+   "t": 1797703505.0,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 2,
+   "t": 1797703506.0,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 2,
+   "t": 1797703507.0,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 2,
+   "t": 1797703508.1,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 48.3
+  },
+  {
+   "level": 2,
+   "t": 1797703509.1,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 48.3
+  },
+  {
+   "level": 2,
+   "t": 1797703510.2,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703511.2,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703512.3,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703513.3,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703514.3,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703515.4,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703516.4,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703517.4,
+   "gpu_util": 25.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703518.5,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703519.5,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703520.5,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703521.6,
+   "gpu_util": 56.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703522.6,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703523.6,
+   "gpu_util": 56.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703524.7,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703525.7,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703526.7,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703527.8,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703528.8,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703529.8,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 2,
+   "t": 1797703530.9,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703531.9,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703533.0,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703534.0,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703535.1,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703536.1,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703537.1,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703538.1,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.0
+  },
+  {
+   "level": 2,
+   "t": 1797703539.2,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703540.2,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703541.2,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703542.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703543.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703544.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703545.4,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703546.4,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703547.4,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703548.5,
+   "gpu_util": 77.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703549.5,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703550.5,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703551.6,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703552.6,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703553.6,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703554.7,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703555.7,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703556.7,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703557.8,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703558.8,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703559.8,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703560.9,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703561.9,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703562.9,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703564.0,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703565.0,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703566.1,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703567.1,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703568.1,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703569.2,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703570.2,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703571.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703572.3,
+   "gpu_util": 27.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703573.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703574.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.7
+  },
+  {
+   "level": 2,
+   "t": 1797703575.3,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703576.4,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703577.4,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703578.5,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703579.5,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703580.5,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703581.6,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703582.6,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703583.6,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 2,
+   "t": 1797703584.7,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703585.7,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703586.7,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703587.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703588.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703589.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703590.9,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703591.9,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703593.0,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703594.0,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703595.1,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703596.1,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703597.1,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703598.1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703599.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703600.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703601.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703602.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703603.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703604.3,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703605.4,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703606.4,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703607.4,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703608.5,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 2,
+   "t": 1797703609.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703610.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 43.1
+  },
+  {
+   "level": 3,
+   "t": 1797703611.6,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 46.9
+  },
+  {
+   "level": 3,
+   "t": 1797703612.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.2
+  },
+  {
+   "level": 3,
+   "t": 1797703613.6,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 3,
+   "t": 1797703614.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 3,
+   "t": 1797703615.7,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 3,
+   "t": 1797703616.7,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 47.4
+  },
+  {
+   "level": 3,
+   "t": 1797703617.8,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 48.3
+  },
+  {
+   "level": 3,
+   "t": 1797703618.8,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703619.8,
+   "gpu_util": 18.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703620.9,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703621.9,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703623.0,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703624.0,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703625.0,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703626.1,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703627.1,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703628.1,
+   "gpu_util": 47.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703629.2,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703630.2,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703631.2,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703632.3,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703633.3,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703634.3,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 49.2
+  },
+  {
+   "level": 3,
+   "t": 1797703635.3,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703636.4,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703637.4,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703638.4,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703639.5,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703640.5,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703641.5,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703642.5,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703643.6,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 50.2
+  },
+  {
+   "level": 3,
+   "t": 1797703644.6,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703645.6,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703646.7,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703647.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703648.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703649.7,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703650.8,
+   "gpu_util": 14.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703651.8,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703652.9,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703653.9,
+   "gpu_util": 22.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703655.0,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703656.0,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703657.1,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703658.1,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703659.1,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703660.2,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703661.2,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703662.2,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703663.3,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703664.3,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703665.3,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703666.4,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703667.4,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703668.4,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703669.4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703670.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703671.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703672.5,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703673.6,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703674.6,
+   "gpu_util": 95.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703675.6,
+   "gpu_util": 96.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703676.7,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703677.7,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703678.7,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703679.8,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703680.8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703681.8,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703682.9,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703683.9,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703684.9,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703686.0,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703687.0,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703688.1,
+   "gpu_util": 87.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703689.1,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703690.2,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703691.2,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703692.2,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703693.3,
+   "gpu_util": 100.0,
+   "gpu_mem_gb": 50.9
+  },
+  {
+   "level": 3,
+   "t": 1797703694.3,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703695.3,
+   "gpu_util": 90.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703696.4,
+   "gpu_util": 91.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703697.4,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703698.4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703699.4,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703700.5,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703701.5,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703702.5,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703703.6,
+   "gpu_util": 98.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703704.6,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703705.6,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703706.7,
+   "gpu_util": 94.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703707.7,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703708.7,
+   "gpu_util": 99.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703709.7,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703710.8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703711.8,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703712.9,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703713.9,
+   "gpu_util": 82.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703714.9,
+   "gpu_util": 83.0,
+   "gpu_mem_gb": 51.6
+  },
+  {
+   "level": 3,
+   "t": 1797703716.0,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703717.0,
+   "gpu_util": 6.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703718.1,
+   "gpu_util": 8.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703719.1,
+   "gpu_util": 6.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703720.1,
+   "gpu_util": 5.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703721.2,
+   "gpu_util": 5.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703722.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  },
+  {
+   "level": 3,
+   "t": 1797703723.2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 47.7
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+[  1.00s] USER: Tell me everything about the solar system.
+[  5.51s] MODEL: The solar system consists of the sun and everything that's orbiting it. There are eight planets, starting with Mercury closest to the sun then Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+[  8.55s] USER: Stop.

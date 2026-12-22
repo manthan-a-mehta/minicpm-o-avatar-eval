@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_overlay",
+  "text": "STORE RECEIPT\nORDER #48213\n2x T-shirt   $38.00\nTotal        $42.80",
+  "style": "receipt"
+ },
+ {
+  "t": 3.008,
+  "event": "user_says",
+  "text": "Can you read the order number on this receipt?",
+  "start": 3.007,
+  "end": 6.457
+ }
+]

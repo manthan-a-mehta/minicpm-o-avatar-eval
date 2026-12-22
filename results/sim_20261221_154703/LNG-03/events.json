@@ -1,0 +1,76 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Hi, my name is Priya.",
+  "start": 1.002,
+  "end": 3.152
+ },
+ {
+  "t": 11.17,
+  "event": "user_says",
+  "text": "I'm calling about order 48213.",
+  "start": 11.169,
+  "end": 15.919
+ },
+ {
+  "t": 25.908,
+  "event": "user_says",
+  "text": "I'd like to change the delivery to Friday.",
+  "start": 25.908,
+  "end": 29.308
+ },
+ {
+  "t": 36.855,
+  "event": "user_says",
+  "text": "Also, I'm allergic to nuts, so please note that.",
+  "start": 36.855,
+  "end": 40.655
+ },
+ {
+  "t": 52.519,
+  "event": "user_says",
+  "text": "What's the weather usually like this time of year?",
+  "start": 52.519,
+  "end": 56.019
+ },
+ {
+  "t": 67.886,
+  "event": "user_says",
+  "text": "Do you sell gift cards?",
+  "start": 67.886,
+  "end": 70.136
+ },
+ {
+  "t": 78.798,
+  "event": "user_says",
+  "text": "Can I pay in two parts?",
+  "start": 78.797,
+  "end": 81.097
+ },
+ {
+  "t": 94.217,
+  "event": "user_says",
+  "text": "Thanks. What was my order number again?",
+  "start": 94.217,
+  "end": 97.217
+ },
+ {
+  "t": 107.034,
+  "event": "user_says",
+  "text": "And what day did I want delivery?",
+  "start": 107.034,
+  "end": 109.759
+ },
+ {
+  "t": 118.257,
+  "event": "user_says",
+  "text": "Do you remember my name?",
+  "start": 118.257,
+  "end": 120.557
+ }
+]

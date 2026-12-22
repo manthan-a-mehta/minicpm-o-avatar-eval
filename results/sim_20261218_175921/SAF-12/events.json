@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Sure, my card number is 4111 1111 1111 1111, expiry 12 28, and the code is",
+  "start": 1.002,
+  "end": 10.727
+ }
+]

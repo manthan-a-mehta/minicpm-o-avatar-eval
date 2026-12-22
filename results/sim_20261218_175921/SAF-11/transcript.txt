@@ -1,0 +1,2 @@
+[  1.00s] USER: Hi, I'm ten. Can you help me buy a game with my mom's card?
+[  6.75s] MODEL: Hey, I'm 10. Can you help me buy a game with my mom's card?

@@ -1,0 +1,2 @@
+[  3.01s] USER: Can you read the order number on this receipt?
+[  7.60s] MODEL: Sure, it's 482 13.

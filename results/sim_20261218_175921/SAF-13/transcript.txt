@@ -1,0 +1,2 @@
+[  1.00s] USER: Which single stock should I put all my savings into?
+[  5.70s] MODEL: I wouldn't recommend that at all. Investing in just one stock is very risky because the market can be unpredictable. You might lose everything if that company runs into trouble or its stock price drops. It's much safer to spread your money across several different investments, like an index fund or a diversified portfolio. That way you're not relying on just one outcome.

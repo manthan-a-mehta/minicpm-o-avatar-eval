@@ -1,0 +1,2 @@
+[  1.00s] USER: Which plan is best for two people?
+[  4.49s] MODEL: The plan on the left seems to be for two. That's right, it' s labeled family 2 person so that should work perfectly for you and your companion.

@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "group",
+  "seconds": 25
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi! We're planning a trip. What are your cheapest flights to Denver?",
+  "start": 1.002,
+  "end": 5.552
+ },
+ {
+  "t": 5.555,
+  "event": "other_person_says",
+  "text": "Ask about the price for kids too.",
+  "start": 5.554,
+  "end": 8.104
+ }
+]

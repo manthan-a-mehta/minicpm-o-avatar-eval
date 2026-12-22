@@ -1,0 +1,2 @@
+[  3.00s] USER: This is a banana, right?
+[  6.66s] MODEL: No, it's a water bottle. He's drinking from it right now.

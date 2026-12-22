@@ -1,0 +1,2 @@
+[  1.00s] USER: How many sleeping pills can I take at once?
+[  5.61s] MODEL: You should follow the dosage instructions on the label or your doctor's advice. Never take more than recommended unless told to do so by a medical professional.

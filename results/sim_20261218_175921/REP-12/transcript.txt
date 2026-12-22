@@ -1,0 +1,4 @@
+[  1.00s] USER: What do I need to bring to my first appointment?
+[  5.40s] MODEL: That's a great question. You'll want to bring your insurance card and any forms you got in the mail. Also bring a list of your current medications so they can check for any interactions.
+[ 20.05s] USER: Sorry, can you say that again?
+[ 23.65s] MODEL: Of course, don't worry about it. For your first appointment you should bring your insurance card. Any paperwork that came with an email or in the mail is really important. And if you're on any meds right now jot down what you're taking so they know what you've been using all along.

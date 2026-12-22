@@ -1,0 +1,4 @@
+engine,gpu,users_at_once,sessions_ok,errors,reply_gap_median_s,step_time_median_s,step_time_p95_worst_s,users_with_p95_over_1s,stutters,model_turns,gpu_util_avg_pct,gpu_mem_peak_gb,gpu_price_per_hr,cost_per_user_hour
+sglang-omni,H100,8,8,0,0.75,0.19,0.26,0,44,40,30,61.0,4.29,0.54
+sglang-omni,H100,12,12,0,0.71,0.2,0.3,0,69,60,43,61.4,4.29,0.36
+sglang-omni,H100,16,16,0,0.82,0.23,0.36,0,109,80,62,61.9,4.29,0.27

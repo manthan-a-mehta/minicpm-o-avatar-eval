@@ -1,0 +1,28 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hang on, be right back.",
+  "start": 1.003,
+  "end": 3.153
+ },
+ {
+  "t": 3.154,
+  "event": "user_leaves_frame"
+ },
+ {
+  "t": 23.155,
+  "event": "user_returns"
+ },
+ {
+  "t": 24.157,
+  "event": "user_says",
+  "text": "Okay, I'm back. Where were we?",
+  "start": 24.157,
+  "end": 26.757
+ }
+]

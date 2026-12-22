@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you walk me through how to set up a budget?
+[  5.56s] MODEL: Sure, setting up a budget starts with knowing your income. Figure out how much money you have coming in each month from jobs or other sources. Then, list all your expenses like rent, groceries, and utilities. Categorize them as fixed costs which stay the same or variable costs that change. Next, subtract your total expenses from your income to see if you’re spending more than you earn. If there’s a gap, look for areas where you can cut back, like dining out or subscriptions. You might also want to set aside some money for savings or emergencies. Do you have any specific goals, like saving for a trip or paying off debt?
+[  8.62s] USER: Uh-huh.
+[ 12.52s] USER: Right.

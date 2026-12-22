@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.58s] MODEL: Sure, credit scores range from
+[  6.60s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 13.66s] MODEL: You can check it for free through most banks or financial apps. Just log in and look for a section called credit score or personal finance.

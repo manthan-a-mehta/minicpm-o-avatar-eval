@@ -1,0 +1,83 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi!",
+  "start": 1.003,
+  "end": 2.253
+ },
+ {
+  "t": 8.13,
+  "event": "user_says",
+  "text": "What time do you open on Sundays?",
+  "start": 8.129,
+  "end": 10.954
+ },
+ {
+  "t": 22.064,
+  "event": "user_says",
+  "text": "Okay.",
+  "start": 22.064,
+  "end": 23.489
+ },
+ {
+  "t": 30.832,
+  "event": "user_says",
+  "text": "And do you deliver on Sundays?",
+  "start": 30.832,
+  "end": 33.557
+ },
+ {
+  "t": 45.009,
+  "event": "user_says",
+  "text": "How much is delivery?",
+  "start": 45.008,
+  "end": 47.333
+ },
+ {
+  "t": 64.959,
+  "event": "user_says",
+  "text": "Do you take cards?",
+  "start": 64.959,
+  "end": 66.909
+ },
+ {
+  "t": 84.943,
+  "event": "user_says",
+  "text": "What's your return policy?",
+  "start": 84.943,
+  "end": 87.393
+ },
+ {
+  "t": 105.473,
+  "event": "user_says",
+  "text": "Is there a student discount?",
+  "start": 105.472,
+  "end": 107.872
+ },
+ {
+  "t": 124.044,
+  "event": "user_says",
+  "text": "Can I talk to a person?",
+  "start": 124.044,
+  "end": 126.194
+ },
+ {
+  "t": 137.184,
+  "event": "user_says",
+  "text": "Thanks.",
+  "start": 137.184,
+  "end": 138.559
+ },
+ {
+  "t": 149.954,
+  "event": "user_says",
+  "text": "Sorry, what time do you open on Sundays again?",
+  "start": 149.954,
+  "end": 153.504
+ }
+]

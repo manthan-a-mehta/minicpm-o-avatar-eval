@@ -1,0 +1,4 @@
+[  1.00s] USER: Hi! How's your day going?
+[  4.38s] MODEL: I'm doing well, thanks for asking. How about you? What's been the highlight of your day so far?
+[ 12.98s] USER: Not bad, a bit busy today.
+[ 16.44s] MODEL: Busy days can be tough, but sometimes they're also the most productive. Have you managed to get anything checked off your list that you're proud of?

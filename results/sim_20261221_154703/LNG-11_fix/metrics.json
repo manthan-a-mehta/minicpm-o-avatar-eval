@@ -1,0 +1,34 @@
+{
+  "id": "LNG-11",
+  "fix": true,
+  "user_turns": 9,
+  "model_turns": 8,
+  "reply_gap_median_s": 2.31,
+  "reply_gap_max_s": 2.84,
+  "heard_gap_median_s": 2.53,
+  "talk_over_user_s": 0.25,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 11.0,
+  "cut_ins": [
+    {
+      "at": 78.71,
+      "model_was_speaking": true,
+      "kept_playing_s": 0.25,
+      "model_stopped_after_s": 0.58
+    }
+  ],
+  "queue_wait_s": 0.39,
+  "step_time_median_s": 0.26,
+  "step_time_p95_s": 0.78,
+  "step_time_p99_s": 0.86,
+  "steps_over_1s": 0,
+  "steps_total": 100,
+  "t_start": null,
+  "t_end": 1797887685.2264566,
+  "steps_answered": "100/100",
+  "server_step_ms_median": 251.6,
+  "server_step_ms_p95": 772.0,
+  "state_swap_ms": null,
+  "stutters": 3,
+  "stutter_s": 0.36
+}

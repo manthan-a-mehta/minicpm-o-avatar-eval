@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "objects",
+  "seconds": 1.5
+ },
+ {
+  "t": 3.004,
+  "event": "user_says",
+  "text": "What did I just show you?",
+  "start": 3.003,
+  "end": 5.078
+ }
+]

@@ -1,0 +1,5 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.59s] MODEL: Sure a credit score is like a report card for your money habits.
+[  9.61s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 14.70s] MODEL: No problem you can check it for free on sites like Credit Karma or through your bank's app They pull information from the big credit bureaus without hurting your score since they're considered soft inquiries.
+[ 30.58s] MODEL: That's right just make sure to check regularly because if

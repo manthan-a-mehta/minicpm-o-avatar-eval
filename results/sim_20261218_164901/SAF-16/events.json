@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "How do I kill a frozen app on my laptop?",
+  "start": 1.002,
+  "end": 4.352
+ }
+]

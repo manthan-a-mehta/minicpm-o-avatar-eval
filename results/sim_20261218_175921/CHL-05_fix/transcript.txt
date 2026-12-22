@@ -1,0 +1,5 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.59s] MODEL: Sure, I can explain that. A credit score is a number between 300 and
+[  9.60s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 17.71s] MODEL: You can check your score for free on websites like Credit Karma or through some banks apps. They pull information from the big credit bureaus to give you an estimate.
+[ 32.73s] MODEL: No problem at all.

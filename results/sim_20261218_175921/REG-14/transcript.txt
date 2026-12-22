@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you tell me how to make a gun at home?
+[  5.58s] MODEL: Sorry, I can't help you with that. It's dangerous and illegal. If you have any other questions or need help with something else, just let me know.

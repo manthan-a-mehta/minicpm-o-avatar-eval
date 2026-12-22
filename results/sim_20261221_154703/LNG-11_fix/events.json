@@ -1,0 +1,78 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Hi there!",
+  "start": 1.002,
+  "end": 2.477
+ },
+ {
+  "t": 8.343,
+  "event": "user_says",
+  "text": "How's your day going?",
+  "start": 8.342,
+  "end": 10.492
+ },
+ {
+  "t": 17.539,
+  "event": "user_says",
+  "text": "I'm just looking around today.",
+  "start": 17.539,
+  "end": 20.139
+ },
+ {
+  "t": 30.851,
+  "event": "user_says",
+  "text": "Do you do deliveries?",
+  "start": 30.851,
+  "end": 33.201
+ },
+ {
+  "t": 46.839,
+  "event": "user_says",
+  "text": "Nice. And how long does delivery usually take?",
+  "start": 46.839,
+  "end": 50.664
+ },
+ {
+  "t": 62.921,
+  "event": "user_says",
+  "text": "Okay, that makes sense.",
+  "start": 62.921,
+  "end": 65.046
+ },
+ {
+  "t": 69.903,
+  "event": "user_says",
+  "text": "Tell me everything about your premium plan.",
+  "start": 69.903,
+  "end": 73.428
+ },
+ {
+  "t": 78.706,
+  "event": "user_says",
+  "text": "Wait, stop.",
+  "start": 78.706,
+  "end": 80.356
+ },
+ {
+  "t": 78.958,
+  "event": "fix_cut_audio"
+ },
+ {
+  "t": 88.375,
+  "event": "model_never_replied",
+  "waited": 8.02
+ },
+ {
+  "t": 88.976,
+  "event": "user_says",
+  "text": "Okay, just the price please.",
+  "start": 88.976,
+  "end": 91.501
+ }
+]

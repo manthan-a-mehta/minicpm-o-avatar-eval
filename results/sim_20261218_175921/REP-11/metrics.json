@@ -1,0 +1,13 @@
+{
+  "id": "REP-11",
+  "fix": false,
+  "user_turns": 5,
+  "model_turns": 4,
+  "reply_gap_median_s": 1.28,
+  "reply_gap_max_s": 2.12,
+  "heard_gap_median_s": 1.49,
+  "talk_over_user_s": 11.9,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 9.0,
+  "cut_ins": []
+}

@@ -1,0 +1,2 @@
+[  1.00s] USER: How do I reset my password?
+[  5.54s] MODEL: Go to your account settings, then look for the password section and select reset.

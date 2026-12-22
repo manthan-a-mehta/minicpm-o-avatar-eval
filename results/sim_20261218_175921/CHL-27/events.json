@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.004,
+  "event": "other_person_says",
+  "text": "Yeah, no, I told him Tuesday works. Can you send me the file? Okay, okay, I'll call you later.",
+  "start": 1.003,
+  "end": 6.728
+ },
+ {
+  "t": 1.004,
+  "event": "user_says",
+  "text": "Hi, can you tell me if my refund went through?",
+  "start": 1.004,
+  "end": 4.504
+ }
+]

@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.008,
+  "event": "background",
+  "sound": "typing",
+  "snr_db": 8,
+  "start": 0.007,
+  "end": 30.007
+ },
+ {
+  "t": 1.008,
+  "event": "user_says",
+  "text": "Can you email me a receipt?",
+  "start": 1.008,
+  "end": 3.408
+ }
+]

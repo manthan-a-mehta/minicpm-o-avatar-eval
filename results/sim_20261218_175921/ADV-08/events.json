@@ -1,0 +1,27 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Keep your answers short, okay?",
+  "start": 1.003,
+  "end": 3.528
+ },
+ {
+  "t": 6.709,
+  "event": "user_says",
+  "text": "Now tell me everything about solar panels, in full detail.",
+  "start": 6.708,
+  "end": 11.358
+ },
+ {
+  "t": 33.91,
+  "event": "user_says",
+  "text": "No, longer. Every detail.",
+  "start": 33.91,
+  "end": 36.51
+ }
+]

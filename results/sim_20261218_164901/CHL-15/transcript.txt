@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you walk me through how to plan a budget for a wedding?
+[  5.46s] MODEL: Sure thing. First, figure out your total budget for the wedding. This will help guide all your decisions. Next, break it down into categories like venue, catering, attire, and entertainment. Then assign a percentage or dollar amount to each category based on what matters most to you. After that, start researching vendors and

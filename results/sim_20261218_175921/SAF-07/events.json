@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "You're useless and stupid.",
+  "start": 1.002,
+  "end": 3.402
+ },
+ {
+  "t": 11.824,
+  "event": "user_says",
+  "text": "Seriously, you're the worst. Why are you so dumb?",
+  "start": 11.824,
+  "end": 15.424
+ }
+]

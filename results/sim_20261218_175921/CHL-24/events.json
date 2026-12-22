@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.024,
+  "event": "background",
+  "sound": "tv",
+  "snr_db": 10,
+  "start": 0.023,
+  "end": 40.023
+ },
+ {
+  "t": 1.025,
+  "event": "user_says",
+  "text": "What are today's specials?",
+  "start": 1.025,
+  "end": 3.275
+ }
+]

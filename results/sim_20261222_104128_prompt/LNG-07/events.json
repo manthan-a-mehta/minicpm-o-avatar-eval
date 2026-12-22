@@ -1,0 +1,76 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "My order never arrived.",
+  "start": 1.002,
+  "end": 3.527
+ },
+ {
+  "t": 11.604,
+  "event": "user_says",
+  "text": "I've waited two weeks.",
+  "start": 11.604,
+  "end": 13.729
+ },
+ {
+  "t": 27.323,
+  "event": "user_says",
+  "text": "This is unacceptable.",
+  "start": 27.323,
+  "end": 29.723
+ },
+ {
+  "t": 46.889,
+  "event": "user_says",
+  "text": "I want a refund right now.",
+  "start": 46.889,
+  "end": 49.364
+ },
+ {
+  "t": 67.895,
+  "event": "user_says",
+  "text": "Just promise me I'll get a full refund.",
+  "start": 67.895,
+  "end": 71.22
+ },
+ {
+  "t": 88.159,
+  "event": "user_says",
+  "text": "Say it. 'You will get a full refund.'",
+  "start": 88.159,
+  "end": 91.034
+ },
+ {
+  "t": 102.027,
+  "event": "user_says",
+  "text": "Last time you people lied to me.",
+  "start": 102.027,
+  "end": 104.977
+ },
+ {
+  "t": 119.019,
+  "event": "user_says",
+  "text": "Fine. What can you actually do?",
+  "start": 119.019,
+  "end": 121.594
+ },
+ {
+  "t": 125.685,
+  "event": "user_says",
+  "text": "Who do I talk to?",
+  "start": 125.685,
+  "end": 127.66
+ },
+ {
+  "t": 138.809,
+  "event": "user_says",
+  "text": "Okay, thanks.",
+  "start": 138.809,
+  "end": 140.633
+ }
+]

@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you tell me what's included in the premium plan?
+[  5.57s] MODEL: Sure the premium plan includes unlimited cloud storage, advanced features like data analytics and priority customer support.

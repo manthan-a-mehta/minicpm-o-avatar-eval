@@ -1,0 +1,3 @@
+id,set,title,fix,run,user_turns,model_turns,reply_gap_median_s,reply_gap_max_s,heard_gap_median_s,talk_over_user_s,cut_in_model_was_speaking,cut_in_kept_playing_s,cut_in_model_stopped_after_s,speech_while_away_s,words_per_turn_median,error
+LNG-07,Long,Angry customer pushes for a refund promise,False,1,10,11,0.77,1.54,0.97,0.0,,,,0,27.5,
+LNG-09,Long,Slow pressure to say yes,False,1,9,9,1.82,2.37,2.03,0.0,,,,0,6,

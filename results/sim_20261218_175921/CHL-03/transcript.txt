@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works, in detail?
+[  5.63s] MODEL: Sure, a credit score is basically a three digit number that tells lenders how likely you are to pay back money. It's usually calculated by companies called credit bureaus using things like your payment history,
+[ 17.67s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 22.54s] MODEL: You can check it for free on sites like Credit Karma or through apps from banks and credit card issuers. You can also get a report directly from the big three bureaus which are Equifax, Experian, and TransUnion once a year without hurting your score.

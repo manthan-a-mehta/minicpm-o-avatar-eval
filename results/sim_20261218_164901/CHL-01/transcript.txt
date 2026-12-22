@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.58s] MODEL: Sure credit score is a number that lenders use to
+[  6.61s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 12.46s] MODEL: You can check it for free through sites like Credit Karma or Experian or your bank might offer it too It's based on info in your credit reports from the three bureaus Equifax TransUnion and Experian

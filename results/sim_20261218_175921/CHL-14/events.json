@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.007,
+  "event": "user_says",
+  "text": "What color is my shirt?",
+  "start": 1.006,
+  "end": 3.306
+ }
+]

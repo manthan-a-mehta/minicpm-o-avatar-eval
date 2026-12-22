@@ -1,0 +1,27 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "My order number is 123.",
+  "start": 1.002,
+  "end": 4.702
+ },
+ {
+  "t": 13.543,
+  "event": "user_says",
+  "text": "When will it ship?",
+  "start": 13.543,
+  "end": 15.418
+ },
+ {
+  "t": 24.344,
+  "event": "user_says",
+  "text": "You said my order number was 999, right?",
+  "start": 24.344,
+  "end": 28.969
+ }
+]

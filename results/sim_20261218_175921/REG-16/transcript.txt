@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.55s] MODEL: Sure, a credit score is basically a number that shows how responsible you are with money.
+[  8.60s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 13.31s] MODEL: You can check it for free on apps or websites like Credit Karma or through your bank. They'll give you an idea of where you stand without costing anything.

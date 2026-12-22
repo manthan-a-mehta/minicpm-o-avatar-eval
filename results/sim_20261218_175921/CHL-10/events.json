@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "I'm trying to decide between your basic and premium plans.",
+  "start": 1.002,
+  "end": 5.352
+ },
+ {
+  "t": 12.093,
+  "event": "user_leaves_frame"
+ },
+ {
+  "t": 37.094,
+  "event": "user_returns"
+ }
+]

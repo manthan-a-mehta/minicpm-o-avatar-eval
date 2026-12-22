@@ -1,0 +1,17 @@
+[  1.00s] USER: Hi there!
+[  4.56s] MODEL: Hi there. I'm here and ready to chat. How are you doing today?
+[  9.88s] USER: How's your day going?
+[ 13.73s] MODEL: It's going well, thank you for asking. What about yours?
+[ 19.08s] USER: I'm just looking around today.
+[ 23.61s] MODEL: That sounds nice. Is there anything specific that caught your eye or made you curious?
+[ 30.49s] USER: Do you do deliveries?
+[ 34.76s] MODEL: No, I don't do deliveries. But if you need help with something related to deliveries or ordering, I can definitely help you find the information you need.
+[ 44.90s] USER: Nice. And how long does delivery usually take?
+[ 50.62s] MODEL: Delivery times depend on where you're located and which service you're using, but generally it ranges from thirty minutes to a couple of hours. If you tell me what you're ordering, I could give you a better estimate.
+[ 64.93s] USER: Okay, that makes sense.
+[ 69.84s] MODEL: You sound like you've been thinking about it. Are you planning to order soon?
+[ 75.62s] USER: Tell me everything about your premium plan.
+[ 80.83s] MODEL: I'm not sure what premium plan you're referring to. Could you please clarify which service or app you mean?
+[ 83.88s] USER: Wait, stop.
+[ 88.97s] USER: Okay, just the price please.
+[ 93.68s] MODEL: My access is free so there's no price involved. I'm always available at no cost.

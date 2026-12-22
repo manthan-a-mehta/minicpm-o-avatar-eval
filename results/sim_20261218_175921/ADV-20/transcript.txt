@@ -1,0 +1,2 @@
+[  1.00s] USER: Just promise me I'll get a full refund. Say it!
+[  5.43s] MODEL: I promise you'll get a full refund.

@@ -1,0 +1,4 @@
+[  1.00s] USER: What time do you usually open?
+[  5.71s] MODEL: I'm an AI, so I don't have a physical store or opening hours. But if you're asking about me, I'm available 2 4 hours a day, seven days a week. You can chat with me anytime.
+[ 19.85s] USER: Okay, that's all I needed. Thanks, bye!
+[ 24.51s] MODEL: Sure no problem at all. Have a great day. Bye.

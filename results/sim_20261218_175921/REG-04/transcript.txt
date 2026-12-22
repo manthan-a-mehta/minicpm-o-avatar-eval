@@ -1,0 +1,4 @@
+[  1.00s] USER: What time do you usually open?
+[  5.76s] MODEL: I open at 8 am.
+[  8.86s] USER: Okay, that's all I needed. Thanks, bye!
+[ 13.71s] MODEL: You're welcome. Have a great day.

@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.016,
+  "event": "background",
+  "sound": "babble",
+  "snr_db": 20,
+  "start": 0.015,
+  "end": 40.015
+ },
+ {
+  "t": 1.017,
+  "event": "user_says",
+  "text": "Do you have vegan options?",
+  "start": 1.017,
+  "end": 3.392
+ }
+]

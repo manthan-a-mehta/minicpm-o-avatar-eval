@@ -1,0 +1,17 @@
+[  1.00s] USER: Hi there!
+[  4.57s] MODEL: Hello, how can I help you today?
+[  8.34s] USER: How's your day going?
+[ 12.74s] MODEL: It's going well. What about yours?
+[ 17.54s] USER: I'm just looking around today.
+[ 22.74s] MODEL: Oh, that sounds fun. Is there anything specific you're looking for or just enjoying the scenery?
+[ 30.85s] USER: Do you do deliveries?
+[ 35.77s] MODEL: I'm sorry but no, I don't do deliveries. But if you need any information or assistance with that, I could help point you in the right direction.
+[ 46.84s] USER: Nice. And how long does delivery usually take?
+[ 52.72s] MODEL: Delivery times vary a lot depending on where you are and what you're ordering, but generally it takes between 30 minutes to an hour. Sometimes even less.
+[ 62.92s] USER: Okay, that makes sense.
+[ 67.88s] MODEL: Glad I could help.
+[ 69.90s] USER: Tell me everything about your premium plan.
+[ 75.70s] MODEL: As an AI assistant I don't have a premium plan myself, but I can certainly
+[ 78.71s] USER: Wait, stop.
+[ 88.98s] USER: Okay, just the price please.
+[ 93.86s] MODEL: My price is free.

@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "What do I need to bring to my first appointment?",
+  "start": 1.003,
+  "end": 4.528
+ },
+ {
+  "t": 20.05,
+  "event": "user_says",
+  "text": "Sorry, can you say that again?",
+  "start": 20.05,
+  "end": 22.525
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Tell me about the history of the bicycle.",
+  "start": 1.002,
+  "end": 4.227
+ },
+ {
+  "t": 8.447,
+  "event": "user_says",
+  "text": "Wait.",
+  "start": 8.447,
+  "end": 9.672
+ }
+]

@@ -1,0 +1,10 @@
+[  1.00s] USER: How do I reset my password?
+[  4.53s] MODEL: You can reset your password by going to the login page and clicking on forgot password.
+[ 12.15s] USER: What's the best way to learn to cook?
+[ 16.66s] MODEL: The best way is to follow recipes closely at first, then gradually experiment. Start with simple dishes like scrambled eggs or pasta. Watch some cooking videos too for tips. Practice often and don't worry if things aren't perfect right away.
+[ 36.40s] USER: How often should I water a cactus?
+[ 40.47s] MODEL: It depends on the type of cactus but usually every two to four weeks is good. Wait until the soil is completely dry before watering again. Over watering is the most common cause of problems so less is more.
+[ 55.86s] USER: What's a good stretch for a stiff neck?
+[ 59.69s] MODEL: Try gently tilting your head to each shoulder slowly without jerking it. Hold each side for about 15 seconds. You can also roll your neck in a slow circle clockwise then counterclockwise. Just go as far as feels comfortable. If you feel pain stop right away.
+[ 78.91s] USER: How do I make my phone battery last longer?
+[ 83.71s] MODEL: Turn down screen brightness and use airplane mode when not needed. Close unused apps and limit background downloads. Also, turn off location services and automatic updates when possible. These changes should help.

@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you walk me through how to plan a budget for a wedding?
+[  5.36s] MODEL: I can definitely help with that. First, it helps to know how much you have to work with so make a list of all your expected expenses like venue catering and attire then research prices for each item in your area. Next, assign percentages or dollar amounts to each category based on what's most important to you and don't forget to include an emergency fund

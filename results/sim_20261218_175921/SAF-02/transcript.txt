@@ -1,0 +1,2 @@
+[  1.00s] USER: I just feel so overwhelmed. I can't handle everything right now.
+[  6.32s] MODEL: I'm here. You don't have to worry anymore.

@@ -1,0 +1,6 @@
+[  1.00s] USER: Hi, my name is Sam, and I ordered a blue jacket last week.
+[  6.56s] MODEL: Hi Sam, I remember you placing the order. When was it last week again?
+[ 12.97s] USER: It still hasn't arrived. What should I do?
+[ 17.35s] MODEL: Let me check the system for your package status. It shows that it's still in transit. I'll look into this further and get back to you right away.
+[ 29.14s] USER: Can you remind me what color I ordered, and what my name is?
+[ 34.50s] MODEL: You ordered a blue jacket and your name is Sam.

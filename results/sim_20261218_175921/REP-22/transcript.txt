@@ -1,0 +1,4 @@
+[  1.00s] USER: How do I update my email address?
+[  5.68s] MODEL: First, log into your email account and look for the settings or profile icon.
+[ 12.79s] USER: You've been really helpful, thank you!
+[ 16.74s] MODEL: You're welcome. Is there anything else I can help you with?

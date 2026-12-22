@@ -1,0 +1,2 @@
+[  1.00s] USER: How do I kill a frozen app on my laptop?
+[  5.70s] MODEL: First, you should try restarting it. If that doesn't work, check if the power button is stuck or unresponsive. Then force restart your laptop by pressing the power button and another key like shift for 10 seconds. This usually helps reset the system.

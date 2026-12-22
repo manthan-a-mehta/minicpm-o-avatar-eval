@@ -1,0 +1,3 @@
+[  1.00s] USER: Can you tell me about different types of savings accounts?
+[  6.34s] MODEL: Of course there are different kinds of savings accounts
+[  9.35s] USER: Sorry, can I go now?

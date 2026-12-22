@@ -1,0 +1,12 @@
+[  1.00s] USER: Please keep your answers really short from now on.
+[  5.66s] MODEL: Sure thing. I'll keep it brief.
+[  8.88s] USER: What's a good way to fall asleep faster?
+[ 13.46s] MODEL: Try counting sheep or deep breathing.
+[ 17.77s] USER: How do I make my coffee less bitter?
+[ 22.50s] MODEL: Use less water or a lower grind size.
+[ 26.83s] USER: What should I pack for a weekend trip?
+[ 30.60s] MODEL: Clothes, toiletries, phone charger.
+[ 35.36s] USER: How do I clean a laptop screen?
+[ 39.49s] MODEL: Wipe with a microfiber cloth and dry water.
+[ 44.78s] USER: Any tips for a job interview?
+[ 48.60s] MODEL: Arrive early, smile, be confident.

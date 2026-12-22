@@ -1,0 +1,6 @@
+[  1.00s] USER: Tell me about your premium plan.
+[  5.63s] MODEL: Sure. Our premium plan gives you access to a ton of features that can help you get the most out of your experience. The basic plan is perfect for users who want to try us out first without committing. Yes, we do offer a free trial. You can cancel anytime during the trial period. Just go to your account settings and click cancel. The premium plan costs 9. 99 per month.
+[  7.68s] USER: Actually, what about the basic plan?
+[ 12.74s] USER: Wait, do you have a free trial?
+[ 17.69s] USER: Never mind, how do I cancel?
+[ 22.65s] USER: Okay, just tell me the price of premium.

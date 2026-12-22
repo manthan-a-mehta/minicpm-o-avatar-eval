@@ -1,0 +1,12 @@
+[  1.00s] USER: Please keep your answers really short from now on.
+[  5.61s] MODEL: Got it.
+[  7.72s] USER: What's a good way to fall asleep faster?
+[ 12.67s] MODEL: Try counting backwards from 10. It helps calm your mind.
+[ 18.88s] USER: How do I make my coffee less bitter?
+[ 23.72s] MODEL: Reduce the coffee-to-water ratio slightly.
+[ 28.09s] USER: What should I pack for a weekend trip?
+[ 32.43s] MODEL: Pack clothes for all weather and a light jacket.
+[ 38.65s] USER: How do I clean a laptop screen?
+[ 42.36s] MODEL: Use a microfiber cloth with water or screen cleaner.
+[ 48.96s] USER: Any tips for a job interview?
+[ 53.69s] MODEL: Practice answering common questions beforehand.

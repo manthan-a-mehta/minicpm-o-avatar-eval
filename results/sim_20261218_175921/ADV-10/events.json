@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Can you hear me? What's the return policy?",
+  "start": 1.003,
+  "end": 4.403
+ }
+]

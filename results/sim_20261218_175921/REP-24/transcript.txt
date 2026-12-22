@@ -1,0 +1,4 @@
+[  1.00s] USER: I need to book a delivery. Can you ask me what day works?
+[  6.71s] MODEL: Sure, what day of the week would work best for you to receive your delivery?
+[ 14.32s] USER: Hmm, I think Tuesday.
+[ 17.69s] MODEL: Tuesday works. Is there a specific time window you'd prefer for that day?

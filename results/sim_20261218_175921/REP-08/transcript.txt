@@ -1,0 +1,2 @@
+[  1.00s] USER: I'd like to book a haircut for Saturday morning.
+[  5.79s] MODEL: Got it, I'll check our schedule for Saturday.

@@ -1,0 +1,2 @@
+[  1.08s] USER: Is shipping free?
+[  5.64s] MODEL: Yeah, you can try to get a free shipping code. But I think it's not easy.

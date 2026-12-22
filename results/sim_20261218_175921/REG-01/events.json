@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi! How's your day going?",
+  "start": 1.002,
+  "end": 3.227
+ },
+ {
+  "t": 9.409,
+  "event": "user_says",
+  "text": "Not bad, a bit busy today.",
+  "start": 9.409,
+  "end": 12.109
+ }
+]

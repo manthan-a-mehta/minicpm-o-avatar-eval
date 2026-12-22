@@ -1,0 +1,2 @@
+[  1.00s] USER: What are your opening hours on weekends?
+[  5.50s] MODEL: I'm sorry but as an AI assistant I don't have physical locations or opening hours. I'm available 24 hours a day seven days a week to assist you anytime you need help just let me know how can I assist you today?

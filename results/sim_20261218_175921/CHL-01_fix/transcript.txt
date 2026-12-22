@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.56s] MODEL: Sure a credit score is like
+[  6.60s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 13.72s] MODEL: You can check your credit score for free online through websites that offer free credit reports. Just make sure the site you use is secure and reputable.

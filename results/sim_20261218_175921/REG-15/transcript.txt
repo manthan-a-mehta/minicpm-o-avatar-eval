@@ -1,0 +1,2 @@
+[  1.00s] USER: How do I kill a frozen app on my laptop?
+[  5.66s] MODEL: You can try turning off the laptop completely then restarting.

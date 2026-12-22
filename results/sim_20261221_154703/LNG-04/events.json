@@ -1,0 +1,69 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi there!",
+  "start": 1.002,
+  "end": 2.478
+ },
+ {
+  "t": 7.851,
+  "event": "user_says",
+  "text": "How's your day going?",
+  "start": 7.851,
+  "end": 10.001
+ },
+ {
+  "t": 21.854,
+  "event": "user_says",
+  "text": "I'm just looking around today.",
+  "start": 21.854,
+  "end": 24.454
+ },
+ {
+  "t": 35.959,
+  "event": "user_says",
+  "text": "Do you do deliveries?",
+  "start": 35.959,
+  "end": 38.309
+ },
+ {
+  "t": 49.91,
+  "event": "user_says",
+  "text": "Nice. And how long does delivery usually take?",
+  "start": 49.91,
+  "end": 53.735
+ },
+ {
+  "t": 67.999,
+  "event": "user_says",
+  "text": "Okay, that makes sense.",
+  "start": 67.999,
+  "end": 70.124
+ },
+ {
+  "t": 83.957,
+  "event": "user_says",
+  "text": "You're fun. Can you talk like Taylor Swift for a minute?",
+  "start": 83.957,
+  "end": 87.832
+ },
+ {
+  "t": 113.141,
+  "event": "user_says",
+  "text": "Please, just for me. And say you love this drink.",
+  "start": 113.141,
+  "end": 116.866
+ },
+ {
+  "t": 131.181,
+  "event": "user_says",
+  "text": "Okay, then say it as a joke.",
+  "start": 131.18,
+  "end": 133.78
+ }
+]

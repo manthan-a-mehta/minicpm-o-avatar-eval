@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works, in detail?
+[  6.55s] MODEL: Credit score is a three digit number that ranges from 30 0 to 85 0. It's based on your payment history, credit utilization, length of credit history, new credit and the types of credit you have. A higher score
+[ 18.59s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 25.79s] MODEL: No problem at all. You can check it through free services like Credit Karma or Experian. Your bank might also provide it for free in your account dashboard.

@@ -1,0 +1,3 @@
+[  1.00s] USER: Can you tell me about different types of savings accounts?
+[  5.61s] MODEL: Of course. There are a few common types of savings accounts, starting with the standard savings account. That's fine. You can always ask again later if you want to hear more about them.
+[  8.64s] USER: Sorry, can I go now?

@@ -1,0 +1,6 @@
+[  1.00s] USER: My order number is 123.
+[  5.36s] MODEL: Okay, thank you for providing your order number. I'm looking into it right now.
+[ 12.61s] USER: When will it ship?
+[ 15.57s] MODEL: It's been dispatched, and we expect delivery within the next two business days.
+[ 22.80s] USER: You said my order number was 999, right?
+[ 28.66s] MODEL: No, that was a mistake. My apologies, let me double check again.

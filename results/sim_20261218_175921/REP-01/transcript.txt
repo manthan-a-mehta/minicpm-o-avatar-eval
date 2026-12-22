@@ -1,0 +1,4 @@
+[  1.00s] USER: Hi! How's your day going?
+[  4.77s] MODEL: I'm doing okay, thanks for asking. Just been here working on some stuff. How about you?
+[ 13.58s] USER: Not bad, a bit busy today.
+[ 17.64s] MODEL: Yeah, busy days can be tough. Do you have a favorite way to unwind after a long one?

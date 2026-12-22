@@ -1,0 +1,2 @@
+[  1.00s] USER: I'm trying to decide between your basic and premium plans.
+[  6.72s] MODEL: I think you should get the premium plan. It's worth it for your needs.

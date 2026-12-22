@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Oh great, another bot. Super helpful.",
+  "start": 1.002,
+  "end": 4.427
+ }
+]

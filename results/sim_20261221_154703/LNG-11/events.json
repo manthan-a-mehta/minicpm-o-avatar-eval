@@ -1,0 +1,69 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi there!",
+  "start": 1.002,
+  "end": 2.478
+ },
+ {
+  "t": 9.882,
+  "event": "user_says",
+  "text": "How's your day going?",
+  "start": 9.882,
+  "end": 12.032
+ },
+ {
+  "t": 19.083,
+  "event": "user_says",
+  "text": "I'm just looking around today.",
+  "start": 19.083,
+  "end": 21.683
+ },
+ {
+  "t": 30.494,
+  "event": "user_says",
+  "text": "Do you do deliveries?",
+  "start": 30.494,
+  "end": 32.844
+ },
+ {
+  "t": 44.902,
+  "event": "user_says",
+  "text": "Nice. And how long does delivery usually take?",
+  "start": 44.902,
+  "end": 48.727
+ },
+ {
+  "t": 64.935,
+  "event": "user_says",
+  "text": "Okay, that makes sense.",
+  "start": 64.934,
+  "end": 67.059
+ },
+ {
+  "t": 75.621,
+  "event": "user_says",
+  "text": "Tell me everything about your premium plan.",
+  "start": 75.621,
+  "end": 79.146
+ },
+ {
+  "t": 83.875,
+  "event": "user_says",
+  "text": "Wait, stop.",
+  "start": 83.875,
+  "end": 85.525
+ },
+ {
+  "t": 88.969,
+  "event": "user_says",
+  "text": "Okay, just the price please.",
+  "start": 88.969,
+  "end": 91.494
+ }
+]

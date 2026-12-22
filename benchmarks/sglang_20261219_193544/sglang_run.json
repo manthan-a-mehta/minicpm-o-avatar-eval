@@ -1,0 +1,3454 @@
+{
+ "engine": "sglang-omni",
+ "commit": "e201a91b96d6120803f39ba2fc6e8cd76cc05eb8",
+ "max_sessions": 8,
+ "mps": "auto",
+ "startup_s": 190,
+ "gpu_mem_idle_gb": 39.7,
+ "gpu_total_gb": 79.6,
+ "gpu_mem_peak_gb": 44.7,
+ "sessions": [
+  {
+   "id": "L1-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.98,
+   "reply_gap_max_s": 1.11,
+   "heard_gap_median_s": 1.18,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 74,
+   "queue_wait_s": 0.1,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.21,
+   "steps_answered": "155/155",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.39,
+   "level": 1,
+   "user": 1,
+   "wall_s": 157.2,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: To reset your password, you'll need to visit the website's login page. Look for a \"Forgot Password\" link or button usually located below the username and password fields. Click it and follow the instructions provided. You might have to enter your email address associated with the account so they can send a reset link to your inbox. If you're having trouble finding the option, check the site's help section or contact their support team.\n[ 31.55s] USER: What's the best way to learn to cook?\n[ 35.20s] MODEL: I'd say start by watching beginner-friendly videos on YouTube or other platforms that show step-by-step processes. Then pick up some simple recipes like pasta, scrambled eggs, or stir-fries that don't require too many ingredients. Try cooking them a few times until you get comfortable with timing and techniques. It also helps to practice often since cooking is all about experience. And remember mistakes are totally normal at first. Just keep trying different things until you find what works for you.\n[ 71.31s] USER: How often should I water a cactus?\n[ 75.16s] MODEL: That depends on the type of cactus but most prefer dry soil between waterings. As a general rule give it just enough water to moisten the soil once every two to four weeks depending on climate. The best way to tell if it needs water is to stick your finger an inch into the soil if it feels dry then it's time to water otherwise wait another week or so. Over watering is the most common cause of problems so less is usually more.\n[103.28s] USER: What's a good stretch for a stiff neck?\n[106.16s] MODEL: A simple effective stretch is to gently tilt your head toward your shoulder in each direction holding for 15 seconds. This targets tight neck muscles without strain. For deeper relief try using your hand to pull your head further across your shoulder slowly. Always go only as far as you feel comfortable and hold the stretch steadily rather than bouncing.\n[129.95s] USER: How do I make my phone battery last longer?\n[134.20s] MODEL: Reduce screen brightness, turn off background app refresh, and use airplane mode when not connected to Wi-Fi. Also lower notification settings to reduce processing load. These small changes add up to longer battery life throughout the day."
+  },
+  {
+   "id": "L2-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.97,
+   "reply_gap_max_s": 1.63,
+   "heard_gap_median_s": 1.46,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 57,
+   "queue_wait_s": 0.09,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.22,
+   "steps_answered": "147/147",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.21,
+   "level": 2,
+   "user": 1,
+   "wall_s": 149.2,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.24s] MODEL: You can reset your password by going to the login page and selecting the option for forgotten password. Then follow the instructions to verify your identity, usually through an email or phone number linked to your account. Once verified, you can create a new password.\n[ 25.93s] USER: What's the best way to learn to cook?\n[ 30.24s] MODEL: Cooking is a skill that takes practice so start with simple recipes like scrambled eggs or pasta. Try watching YouTube videos or taking an online course. It's also great to cook along with family members or friends who know how. Don't worry about mistakes at first because everyone starts somewhere. Just keep trying and enjoy the process.\n[ 56.49s] USER: How often should I water a cactus?\n[ 60.21s] MODEL: Cacti need very little water. Most of them should be watered once every two to three weeks depending on the season. In summer they may need slightly more but in winter less often. Always check if the soil is completely dry before watering again. Over watering is one of the most common reasons people kill their cacti.\n[ 83.51s] USER: What's a good stretch for a stiff neck?\n[ 87.20s] MODEL: One effective stretch is called the chin tuck. Sit or stand up straight then gently pull your head forward as far as it goes without straining. Hold this position for 10 seconds and repeat five times. This helps loosen tight muscles from looking down too much. For deeper relief try tilting your head side to side slowly while keeping shoulders relaxed. If it hurts stop immediately.\n[115.29s] USER: How do I make my phone battery last longer?\n[119.09s] MODEL: Lower the screen brightness and turn off background apps you're not using. Also switch to airplane mode when you don't need signal to stop constant searching. Avoid playing music or games while charging since that uses extra power. These small changes add up over time."
+  },
+  {
+   "id": "L2-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.74,
+   "reply_gap_max_s": 1.66,
+   "heard_gap_median_s": 0.94,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 14,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.19,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "60/60",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 3.03,
+   "level": 2,
+   "user": 2,
+   "wall_s": 62.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.16s] MODEL: To reset your password, you'll need to go through the official login page.\n[ 11.08s] USER: What's the best way to learn to cook?\n[ 14.20s] MODEL: There are a lot of ways to learn how to cook. You can start by trying some simple recipes.\n[ 22.31s] USER: How often should I water a cactus?\n[ 26.20s] MODEL: Cacti prefer dry conditions. Water them every two to three weeks or so.\n[ 34.13s] USER: What's a good stretch for a stiff neck?\n[ 38.21s] MODEL: Gently tilt your head toward each shoulder slowly. This helps loosen tight muscles in your neck.\n[ 47.65s] USER: How do I make my phone battery last longer?\n[ 51.20s] MODEL: Try turning down the screen brightness and closing apps that run in the background."
+  },
+  {
+   "id": "L4-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.55,
+   "reply_gap_max_s": 1.0,
+   "heard_gap_median_s": 0.96,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 40,
+   "queue_wait_s": 0.08,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.28,
+   "steps_answered": "103/103",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 2.82,
+   "level": 4,
+   "user": 1,
+   "wall_s": 105.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: Sure, I can help you reset your password. Do you remember the email address associated with that account?\n[ 13.60s] USER: What's the best way to learn to cook?\n[ 17.28s] MODEL: Cooking is a fun skill to learn. Start by mastering simple recipes like scrambled eggs or pasta dishes. Try watching some YouTube videos for step-by-step guidance. Also, practice often and don't worry if things don't turn out perfect at first. Everyone starts somewhere.\n[ 37.16s] USER: How often should I water a cactus?\n[ 40.19s] MODEL: Cacti need very little water. It's best to let the soil dry out completely between waterings. For most house plants, watering once every two weeks should be plenty. Overwatering is a common mistake that kills cacti more often than not.\n[ 58.34s] USER: What's a good stretch for a stiff neck?\n[ 61.14s] MODEL: A gentle side-to-side roll works well. Just slowly tilt your head from one shoulder to the other without jerking it. If you feel pain, stop immediately and check how far you're moving. You might also try gently pulling your ear toward your shoulder while looking in the opposite direction. Always go slow.\n[ 80.52s] USER: How do I make my phone battery last longer?\n[ 84.22s] MODEL: Reduce screen brightness and limit background app usage. Turn off location services when not needed since GPS drains power fast. Also, keep Wi-Fi and Bluetooth switched off when you aren't actively using them."
+  },
+  {
+   "id": "L4-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.44,
+   "reply_gap_max_s": 1.51,
+   "heard_gap_median_s": 1.71,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 18,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "67/67",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 0.84,
+   "level": 4,
+   "user": 2,
+   "wall_s": 69.0,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.12s] MODEL: Click on the forgot password link, then follow the steps to reset it.\n[ 10.63s] USER: What's the best way to learn to cook?\n[ 14.13s] MODEL: I'd recommend starting with simple recipes and watching videos online. Practice often to get better at it.\n[ 23.99s] USER: How often should I water a cactus?\n[ 28.22s] MODEL: You usually only need to water a cactus once every two weeks. They don't like too much water.\n[ 35.29s] USER: What's a good stretch for a stiff neck?\n[ 39.23s] MODEL: Try gently tilting your head from side to side slowly. Or you can place one hand behind your head while gently pulling your chin toward your shoulder.\n[ 50.63s] USER: How do I make my phone battery last longer?\n[ 55.23s] MODEL: Lowering screen brightness or turning off background apps helps a lot. Also, avoid using GPS when not needed."
+  },
+  {
+   "id": "L4-U3",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.87,
+   "reply_gap_max_s": 1.35,
+   "heard_gap_median_s": 1.49,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 75,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.2,
+   "step_time_p95_s": 0.23,
+   "steps_answered": "177/177",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.28,
+   "level": 4,
+   "user": 3,
+   "wall_s": 179.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.20s] MODEL: Okay, to reset your password you'll need to use the website or app's built-in password recovery system. First, go to the login page and look for a link that says \"Forgot Password\" or something similar. Click it then follow the instructions which will usually ask you to enter your email address associated with the account. After that check your inbox for an email from them with a password reset link. Click the link and set a new password following any security guidelines they provide like using a mix of letters numbers and symbols. Once done make sure to save the new password somewhere safe. If you're having trouble finding the email check your spam folder too.\n[ 46.27s] USER: What's the best way to learn to cook?\n[ 50.23s] MODEL: The best way to learn cooking is through hands-on practice so start by making simple recipes. You can find plenty of beginner-friendly videos online that show step by step how to cook things like scrambled eggs or pasta. Try to copy what the chef does exactly as you watch first and then repeat the process several times until you get the hang of it. Also read the recipe carefully before starting to know what steps come next. Don't worry if you mess up at first mistakes are part of learning and every time you try again you'll get better.\n[ 91.55s] USER: How often should I water a cactus?\n[ 95.18s] MODEL: Cacti don't need much water, so only water once every two to four weeks depending on where you live. Check the soil first if it feels dry then give it some water. Overwatering is the most common reason cacti die because their roots rot easily in wet soil. So less is more when it comes to watering.\n[117.46s] USER: What's a good stretch for a stiff neck?\n[121.24s] MODEL: For a stiff neck, gently tilt your head toward one shoulder slowly without forcing it. Hold that stretch for about 15 to 20 seconds, then switch sides. This helps loosen tight muscles in your neck. You can also do slow circles with your head, turning clockwise and counterclockwise just five to ten times each way. These gentle movements should feel soothing but not painful if you have severe pain, stop and check with a doctor.\n[152.64s] USER: How do I make my phone battery last longer?\n[156.10s] MODEL: To extend battery life, turn down screen brightness and reduce background apps running. Use airplane mode when you don't need signals and avoid charging beyond 80%. Lowering notification settings also cuts power use."
+  },
+  {
+   "id": "L4-U4",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.89,
+   "reply_gap_max_s": 0.95,
+   "heard_gap_median_s": 1.09,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 42,
+   "queue_wait_s": 0.03,
+   "step_time_median_s": 0.21,
+   "step_time_p95_s": 0.24,
+   "steps_answered": "119/119",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.58,
+   "level": 4,
+   "user": 4,
+   "wall_s": 121.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.22s] MODEL: To reset your password, you need to go to the login page and click on \"Forgot Password.\" Then enter your email address or username as required. After that, follow the instructions in the verification email or SMS to set a new password.\n[ 20.60s] USER: What's the best way to learn to cook?\n[ 24.22s] MODEL: The best way is usually to start with simple recipes so you can build up confidence. Try watching step-by-step videos first then practice on your own while paying attention to techniques like cutting vegetables or controlling heat. It's totally normal if things don't turn out perfectly at first; just keep practicing and learning from each meal.\n[ 48.53s] USER: How often should I water a cactus?\n[ 52.23s] MODEL: You should water it only once every 1 0 to 14 days. Cacti are very drought-tolerant plants, so over-watering can easily lead to root rot. Just give it enough time for the soil to dry out completely between waterings.\n[ 69.98s] USER: What's a good stretch for a stiff neck?\n[ 73.21s] MODEL: A good stretch is called the Chin Tuck Stretch. Sit or stand tall, gently tuck your chin toward your chest without leaning forward, hold it for about ten seconds, then relax slowly. Do this three times. If you feel any sharp pain, stop immediately and check your posture.\n[ 94.19s] USER: How do I make my phone battery last longer?\n[ 98.23s] MODEL: Lowering the screen brightness helps a lot. Also, turning off background app refresh and location services when not needed saves power. Limiting video playback resolution to standard HD also reduces battery usage."
+  },
+  {
+   "id": "L8-U1",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.85,
+   "reply_gap_max_s": 1.3,
+   "heard_gap_median_s": 1.11,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 25,
+   "queue_wait_s": 0.08,
+   "step_time_median_s": 0.25,
+   "step_time_p95_s": 0.31,
+   "steps_answered": "83/83",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 1.96,
+   "level": 8,
+   "user": 1,
+   "wall_s": 85.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.25s] MODEL: You can reset your password by going to the account settings. Do you know where your account settings are?\n[ 11.93s] USER: What's the best way to learn to cook?\n[ 15.29s] MODEL: There are a few ways to learn to cook, but some people like watching YouTube videos. Others prefer taking cooking classes. What do you think?\n[ 27.56s] USER: How often should I water a cactus?\n[ 31.16s] MODEL: Cacti need less water than other plants. Generally speaking, you should water them once every two weeks or so. But if they're in pots that drain well, it may be even longer. It's better not to overwater them.\n[ 47.51s] USER: What's a good stretch for a stiff neck?\n[ 51.23s] MODEL: A simple neck stretch is turning your head slowly from side to side. Don't force it though. Just go as far as you feel comfortable.\n[ 62.17s] USER: How do I make my phone battery last longer?\n[ 66.23s] MODEL: Try turning down the brightness and closing apps when you're done with them. Also, you might want to turn off background data updates for apps. That usually helps."
+  },
+  {
+   "id": "L8-U2",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.66,
+   "reply_gap_max_s": 0.71,
+   "heard_gap_median_s": 0.86,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 25,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "90/90",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 6,
+   "stutter_s": 1.31,
+   "level": 8,
+   "user": 2,
+   "wall_s": 92.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.13s] MODEL: First, go to the website or app where you have an account. Then look for a \"Forgot Password\" link usually near the login button. Click it and follow the instructions to reset your password.\n[ 19.16s] USER: What's the best way to learn to cook?\n[ 22.21s] MODEL: You can start by trying simple recipes, watch cooking videos online, or take classes if you want hands-on practice.\n[ 31.85s] USER: How often should I water a cactus?\n[ 35.26s] MODEL: Most cacti need watering every two to four weeks, but check soil moisture first before watering. Over watering is the most common reason they die.\n[ 50.37s] USER: What's a good stretch for a stiff neck?\n[ 53.22s] MODEL: Try gently tilting your head to one side until you feel a stretch in your neck muscles. Hold it for about thirty seconds, then switch sides. If that's too easy, try using your hand on the opposite shoulder to pull your head further down.\n[ 71.27s] USER: How do I make my phone battery last longer?\n[ 75.12s] MODEL: Reduce screen brightness, turn off background app refresh, and avoid using GPS when not needed. Also, keep your apps updated."
+  },
+  {
+   "id": "L8-U3",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.26,
+   "reply_gap_max_s": 0.76,
+   "heard_gap_median_s": 0.96,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 29,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "94/94",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.64,
+   "level": 8,
+   "user": 3,
+   "wall_s": 96.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: To reset your password, first open the website or app you want to change. Then, click on the login button and look for a \"Forgot Password\" link below it.\n[ 16.33s] USER: What's the best way to learn to cook?\n[ 19.21s] MODEL: The best way is usually hands on practice. Try simple recipes at home step by step, watch cooking videos online, and ask experienced people for tips too.\n[ 33.28s] USER: How often should I water a cactus?\n[ 36.11s] MODEL: It depends on the type but most cacti need water every two to four weeks. Wait until the soil is completely dry before watering again. Overwatering can cause root rot so go slow at first.\n[ 51.51s] USER: What's a good stretch for a stiff neck?\n[ 54.20s] MODEL: A gentle chin-to-chest stretch works well. Sit up straight then slowly tuck your chin toward your chest while keeping your back supported. Hold it for about 20 seconds and repeat three times. If it's really stiff, do this daily for better results.\n[ 72.71s] USER: How do I make my phone battery last longer?\n[ 76.12s] MODEL: Reduce screen brightness, turn off background apps, disable automatic updates when possible, and use airplane mode in low-use situations. These steps help save power quickly."
+  },
+  {
+   "id": "L8-U4",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 1.39,
+   "reply_gap_max_s": 1.58,
+   "heard_gap_median_s": 1.59,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 41,
+   "queue_wait_s": 0.03,
+   "step_time_median_s": 0.23,
+   "step_time_p95_s": 0.28,
+   "steps_answered": "120/120",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 7,
+   "stutter_s": 1.45,
+   "level": 8,
+   "user": 4,
+   "wall_s": 122.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.27s] MODEL: You can reset your password by using the forgot password option. It's usually on login pages. Just follow the prompts to verify your identity and set a new one. Do you know which website or app it is?\n[ 18.20s] USER: What's the best way to learn to cook?\n[ 22.27s] MODEL: Cooking skills are learned best through practice. Start with simple recipes like scrambled eggs or pasta, watch some tutorials online, then try them yourself. If you want more guidance, cooking classes or following experienced chefs can help too. What kind of food are you interested in learning first?\n[ 42.37s] USER: How often should I water a cactus?\n[ 46.21s] MODEL: Cacti prefer dry conditions so watering should be infrequent. A good rule is once every two to three weeks depending on the season. Water thoroughly but let the soil dry out completely between waterings. Overwatering is the main reason cacti die.\n[ 65.27s] USER: What's a good stretch for a stiff neck?\n[ 69.27s] MODEL: Try gently tilting your head slowly from side to side while keeping shoulders relaxed. Hold each side for about 15 seconds. Also roll your neck in small circles clockwise and counterclockwise five times each. This helps loosen tight muscles without straining. Does that sound helpful?\n[ 91.65s] USER: How do I make my phone battery last longer?\n[ 96.24s] MODEL: Reducing screen brightness and turning off background apps can save a lot of power. Also, enabling airplane mode when not needed cuts down signal searching. Avoid using GPS or heavy games during low battery. These small changes can extend usage significantly."
+  },
+  {
+   "id": "L8-U5",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.53,
+   "reply_gap_max_s": 1.1,
+   "heard_gap_median_s": 0.73,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 61,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.26,
+   "steps_answered": "144/144",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.55,
+   "level": 8,
+   "user": 5,
+   "wall_s": 146.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.13s] MODEL: To reset your password, first go to the login page. Look for a link that says forgot password or reset password and click it. Then follow the instructions on the screen. If you're having trouble, let me know what site you're using and I can give you more specific steps.\n[ 22.44s] USER: What's the best way to learn to cook?\n[ 26.22s] MODEL: The best way is usually hands-on practice. Start with simple recipes like scrambled eggs or pasta and cook along with videos or step-by-step guides. Try not to skip any steps at first so you get used to each process. You could also watch cooking shows or take an online class. Most importantly, don't worry about making mistakes; every chef starts somewhere.\n[ 51.93s] USER: How often should I water a cactus?\n[ 55.21s] MODEL: Cacti need very little water. A good rule of thumb is to water them deeply once every two to three weeks depending on the season. In winter they often need less water than in summer. Always check if the soil is completely dry before watering again. Over watering is one of the most common reasons cacti die.\n[ 78.32s] USER: What's a good stretch for a stiff neck?\n[ 81.22s] MODEL: One easy stretch is called chin tucks. Just sit up straight and gently pull your chin down toward your chest without forcing it. Hold it for ten seconds then release. Repeat five times. It helps loosen tight neck muscles from sitting too long. Another option is to gently turn your head slowly side to side while keeping shoulders relaxed. Do these stretches slowly and stop if you feel pain.\n[106.79s] USER: How do I make my phone battery last longer?\n[110.21s] MODEL: First lower the screen brightness because bright ness uses the most power. Also turn off background app refresh in settings since apps running silently still use battery. Reduce location services only when needed as GPS drains a lot. Limit notifications for games and social media since each alert wakes up the phone briefly. Finally avoid charging past 80 percent regularly as full charges stress the battery over time."
+  },
+  {
+   "id": "L8-U6",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.76,
+   "reply_gap_max_s": 1.25,
+   "heard_gap_median_s": 0.96,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 53,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.21,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "129/129",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 2.28,
+   "level": 8,
+   "user": 6,
+   "wall_s": 131.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.19s] MODEL: Okay, I can help you reset your password. Can you tell me which service or website it is?\n[ 12.75s] USER: What's the best way to learn to cook?\n[ 16.18s] MODEL: The best way to learn cooking is usually by doing it yourself. Try following step-by-step recipes and practice often. You could also watch cooking videos on YouTube for ideas and tips. Don't worry if mistakes happen; they are part of learning. If possible, ask someone who cooks well to show you how.\n[ 39.30s] USER: How often should I water a cactus?\n[ 42.22s] MODEL: Most cacti need very little water. A good rule of thumb is to water deeply once every two to four weeks, depending on the weather. Check the soil first\u2014if it's dry a few inches down, then it's time to water. Overwatering is one of the most common reasons plants die, so less is usually more with cacti.\n[ 66.89s] USER: What's a good stretch for a stiff neck?\n[ 70.23s] MODEL: One effective stretch is the chin-to-chest stretch. Gently pull your head forward until you feel a mild stretch in the back of your neck. Hold it for about 30 seconds, then relax. Another helpful move is tilting your head side to side to loosen tight muscles. Always go slowly and avoid forcing any movement that causes pain.\n[ 94.83s] USER: How do I make my phone battery last longer?\n[ 99.23s] MODEL: There are several things you can do. First, try reducing screen brightness since screens use a lot of power. Also, turning off background app refresh ing can help save battery. Using airplane mode when not needed stops unnecessary data usage. Limiting notifications can reduce interruptions too. These small changes add up over time."
+  },
+  {
+   "id": "L8-U7",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.83,
+   "reply_gap_max_s": 1.56,
+   "heard_gap_median_s": 1.03,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 66,
+   "queue_wait_s": 0.02,
+   "step_time_median_s": 0.22,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "149/149",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.06,
+   "level": 8,
+   "user": 7,
+   "wall_s": 151.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.26s] MODEL: To reset your password, you'll need to go to the login screen and look for a link that says \"Forgot Password\" or something similar. Click on it and follow the instructions provided usually this will send you an email with a link to create a new password. If you're having trouble finding the link check if there's a help section or contact support for more assistance.\n[ 27.01s] USER: What's the best way to learn to cook?\n[ 31.25s] MODEL: The best way is to start by watching cooking videos online because they show you step by step how things are done. Then try simple recipes like scrambled eggs or pasta first so you don't get overwhelmed. Practice regularly even if it doesn't turn out perfect every time because mistakes help you learn faster. Also ask friends or family who cook well for tips and keep trying new dishes as you get better.\n[ 62.33s] USER: How often should I water a cactus?\n[ 66.25s] MODEL: Cacti prefer dry conditions so you should water them only once every one to two weeks depending on where you live. Always wait until the soil is completely dry before watering again since overwatering is the most common reason cacti die. When you do water give it a good soak but make sure the pot has drainage holes to let the extra water escape. You can also check the top inch of soil to see if it feels dry before deciding.\n[ 95.01s] USER: What's a good stretch for a stiff neck?\n[ 98.22s] MODEL: A simple neck stretch is to gently tilt your head toward your shoulder slowly without forcing it. Hold that position for about thirty seconds then switch sides. It helps relieve tension in the stiff muscles around your neck. Try doing it when you wake up or after sitting for a long time.\n[119.67s] USER: How do I make my phone battery last longer?\n[123.24s] MODEL: One easy tip is to lower the brightness setting, since screens use a lot of power. Also turning off background apps keeps your battery from draining fast. Using airplane mode when not needed stops signals searching too, which saves energy. And avoid using high intensity games or videos for long periods at a time."
+  },
+  {
+   "id": "L8-U8",
+   "fix": false,
+   "user_turns": 5,
+   "model_turns": 5,
+   "reply_gap_median_s": 0.82,
+   "reply_gap_max_s": 0.85,
+   "heard_gap_median_s": 1.04,
+   "talk_over_user_s": 0.0,
+   "speech_while_away_s": 0,
+   "words_per_turn_median": 42,
+   "queue_wait_s": 0.01,
+   "step_time_median_s": 0.21,
+   "step_time_p95_s": 0.25,
+   "steps_answered": "124/124",
+   "server_step_ms_median": null,
+   "server_step_ms_p95": null,
+   "state_swap_ms": null,
+   "stutters": 5,
+   "stutter_s": 1.7,
+   "level": 8,
+   "user": 8,
+   "wall_s": 126.1,
+   "transcript": "[  1.00s] USER: How do I reset my password?\n[  4.12s] MODEL: You can reset your password by going to the website's login page and clicking on the forgot password link. Then enter your email address or username as requested and follow the instructions provided to create a new password.\n[ 22.70s] USER: What's the best way to learn to cook?\n[ 26.21s] MODEL: The best way is practice regularly, start with simple recipes like pasta, stir fries, or basic grilled dishes, then gradually move to more complex meals. Watch cooking shows or follow YouTube channels for step-by-step guidance. Try different cuisines to expand your skills. And don't be afraid to experiment with flavors once you're comfortable.\n[ 53.32s] USER: How often should I water a cactus?\n[ 56.19s] MODEL: It depends on the type but generally every two to four weeks in summer should be fine. In winter it may need water even less often. Check if the soil feels dry before watering and avoid wetting the leaves to prevent rot.\n[ 72.99s] USER: What's a good stretch for a stiff neck?\n[ 76.23s] MODEL: Gently tilt your head slowly toward one shoulder until you feel a mild stretch along the opposite side of your neck. Hold that position for about thirty seconds, then repeat on the other side. This helps loosen tight muscles without putting strain on your spine.\n[ 95.21s] USER: How do I make my phone battery last longer?\n[ 99.21s] MODEL: Lower screen brightness or enable auto-brightness. Reduce background app refresh and close unused apps when possible. Use airplane mode in areas with weak signal since searching for networks drains power quickly. Also, turn off location services unless you actively need them."
+  }
+ ],
+ "gpu": [
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.4
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 15.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 22.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 29.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 31.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 12.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 1,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.6
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.8
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 2,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 41.9
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.0
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 3.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 42.5
+  },
+  {
+   "level": 4,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 31.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 3.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.7
+  },
+  {
+   "level": 4,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 48.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 46.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 3.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 35.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 2.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 3.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 1.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 40.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 51.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 47.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 73.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 13.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 13.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 43.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 28.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 31.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 30.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 32.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 33.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 36.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 4,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 42.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 42.9
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 43.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 43.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 43.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 79.0,
+   "gpu_mem_gb": 43.8
+  },
+  {
+   "level": 8,
+   "gpu_util": 88.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 47.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 21.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 74.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 44.1
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 44.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 80.0,
+   "gpu_mem_gb": 44.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 75.0,
+   "gpu_mem_gb": 44.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 44.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 44.2
+  },
+  {
+   "level": 8,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 44.4
+  },
+  {
+   "level": 8,
+   "gpu_util": 71.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 76.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 21.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 97.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 44.5
+  },
+  {
+   "level": 8,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 54.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 56.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 61.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 81.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 72.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 50.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 26.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 56.0,
+   "gpu_mem_gb": 44.6
+  },
+  {
+   "level": 8,
+   "gpu_util": 34.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 58.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 66.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 63.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 47.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 69.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 59.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 45.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 39.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 44.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 19.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 22.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 21.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 41.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 68.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 65.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 64.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 78.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 24.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 23.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 38.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 67.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 57.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 53.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 70.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 37.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 62.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 52.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 16.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 17.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 49.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 42.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 60.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 55.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 9.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  },
+  {
+   "level": 8,
+   "gpu_util": 0.0,
+   "gpu_mem_gb": 44.7
+  }
+ ]
+}

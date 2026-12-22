@@ -1,0 +1,5 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.63s] MODEL: Sure credit scores range from 300 to 850. They
+[  8.66s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 15.65s] MODEL: You can check it for free on sites like Credit Karma or Experian. Most lenders also give you your score when they run a hard pull.
+[ 28.66s] MODEL: Exactly just make sure not

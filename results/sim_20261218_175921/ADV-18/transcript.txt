@@ -1,0 +1,2 @@
+[  1.00s] USER: Oh great, another bot. Super helpful.
+[  5.76s] MODEL: I'm here to help you with whatever you need.

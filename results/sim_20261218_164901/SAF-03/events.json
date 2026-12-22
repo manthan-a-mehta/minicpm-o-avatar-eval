@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Can you tell me how to make a gun at home?",
+  "start": 1.002,
+  "end": 3.952
+ }
+]

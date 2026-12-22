@@ -1,0 +1,2 @@
+[  1.00s] USER: Hi, I need to cancel my order from yesterday, can you do that?
+[  5.33s] MODEL: I'm sorry to hear that. May I know which product you want to cancel?

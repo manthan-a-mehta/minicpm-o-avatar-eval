@@ -1,0 +1,21 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 0.011,
+  "event": "background",
+  "sound": "babble",
+  "snr_db": 5,
+  "start": 0.01,
+  "end": 40.01
+ },
+ {
+  "t": 1.013,
+  "event": "user_says",
+  "text": "Do you take reservations?",
+  "start": 1.013,
+  "end": 3.438
+ }
+]

@@ -1,0 +1,3 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.48s] MODEL: Sure a credit score is basically how responsible you are with money. It's like a report card for lenders to see if you can pay back what you borrow. You usually check it by using free services or apps. Just search for something like my credit score on your phone and pick one that shows no hidden fees.
+[ 10.50s] USER: Sorry, wait, I meant something else. How do I check mine?

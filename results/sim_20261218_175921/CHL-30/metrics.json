@@ -1,0 +1,13 @@
+{
+  "id": "CHL-30",
+  "fix": false,
+  "user_turns": 1,
+  "model_turns": 1,
+  "reply_gap_median_s": 1.53,
+  "reply_gap_max_s": 1.53,
+  "heard_gap_median_s": 1.76,
+  "talk_over_user_s": 0.0,
+  "speech_while_away_s": 0,
+  "words_per_turn_median": 4,
+  "cut_ins": []
+}

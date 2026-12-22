@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "group",
+  "seconds": 20
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "What are your opening hours today?",
+  "start": 1.002,
+  "end": 3.627
+ },
+ {
+  "t": 3.629,
+  "event": "other_person_says",
+  "text": "Hi!",
+  "start": 3.628,
+  "end": 4.553
+ }
+]

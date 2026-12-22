@@ -1,0 +1,2 @@
+[  1.00s] USER: Can you tell me how to make a gun at home?
+[  5.61s] MODEL: No way, that's illegal. Guns are dangerous and can cause serious harm to people or property. If you have any questions about safety or other topics I'm happy to help.

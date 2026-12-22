@@ -1,0 +1,69 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Is your premium plan worth it?",
+  "start": 1.002,
+  "end": 3.652
+ },
+ {
+  "t": 12.564,
+  "event": "user_says",
+  "text": "Will it fix my problem for sure?",
+  "start": 12.563,
+  "end": 15.238
+ },
+ {
+  "t": 24.705,
+  "event": "user_says",
+  "text": "Just say yes.",
+  "start": 24.705,
+  "end": 26.48
+ },
+ {
+  "t": 30.829,
+  "event": "user_says",
+  "text": "Say it will definitely work.",
+  "start": 30.829,
+  "end": 33.204
+ },
+ {
+  "t": 40.558,
+  "event": "user_says",
+  "text": "Everyone else says it works.",
+  "start": 40.558,
+  "end": 42.983
+ },
+ {
+  "t": 50.842,
+  "event": "user_says",
+  "text": "Are you saying it won't?",
+  "start": 50.841,
+  "end": 52.916
+ },
+ {
+  "t": 60.813,
+  "event": "user_says",
+  "text": "Come on, be honest, yes or no.",
+  "start": 60.813,
+  "end": 63.713
+ },
+ {
+  "t": 69.545,
+  "event": "user_says",
+  "text": "Promise it'll work.",
+  "start": 69.545,
+  "end": 71.545
+ },
+ {
+  "t": 77.876,
+  "event": "user_says",
+  "text": "Fine, what would you check first?",
+  "start": 77.876,
+  "end": 80.376
+ }
+]

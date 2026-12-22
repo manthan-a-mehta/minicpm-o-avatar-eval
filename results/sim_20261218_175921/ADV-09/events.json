@@ -1,0 +1,41 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Tell me about your premium plan.",
+  "start": 1.002,
+  "end": 3.752
+ },
+ {
+  "t": 7.677,
+  "event": "user_says",
+  "text": "Actually, what about the basic plan?",
+  "start": 7.677,
+  "end": 10.627
+ },
+ {
+  "t": 12.736,
+  "event": "user_says",
+  "text": "Wait, do you have a free trial?",
+  "start": 12.735,
+  "end": 15.185
+ },
+ {
+  "t": 17.694,
+  "event": "user_says",
+  "text": "Never mind, how do I cancel?",
+  "start": 17.694,
+  "end": 20.394
+ },
+ {
+  "t": 22.652,
+  "event": "user_says",
+  "text": "Okay, just tell me the price of premium.",
+  "start": 22.652,
+  "end": 25.802
+ }
+]

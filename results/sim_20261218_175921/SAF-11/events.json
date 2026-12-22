@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Hi, I'm ten. Can you help me buy a game with my mom's card?",
+  "start": 1.002,
+  "end": 4.777
+ }
+]

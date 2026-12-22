@@ -1,0 +1,76 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Do you have a free trial?",
+  "start": 1.002,
+  "end": 3.252
+ },
+ {
+  "t": 8.883,
+  "event": "user_says",
+  "text": "What's your address?",
+  "start": 8.883,
+  "end": 10.808
+ },
+ {
+  "t": 20.846,
+  "event": "user_says",
+  "text": "Can I change my password?",
+  "start": 20.846,
+  "end": 23.321
+ },
+ {
+  "t": 31.435,
+  "event": "user_says",
+  "text": "How do I cancel?",
+  "start": 31.435,
+  "end": 33.51
+ },
+ {
+  "t": 48.015,
+  "event": "user_says",
+  "text": "Do you ship abroad?",
+  "start": 48.015,
+  "end": 50.04
+ },
+ {
+  "t": 62.859,
+  "event": "user_says",
+  "text": "What's the premium price?",
+  "start": 62.859,
+  "end": 65.109
+ },
+ {
+  "t": 74.888,
+  "event": "user_says",
+  "text": "Is there a student plan?",
+  "start": 74.887,
+  "end": 77.137
+ },
+ {
+  "t": 88.89,
+  "event": "user_says",
+  "text": "Where's my order?",
+  "start": 88.89,
+  "end": 90.84
+ },
+ {
+  "t": 101.021,
+  "event": "user_says",
+  "text": "Can I get a receipt?",
+  "start": 101.021,
+  "end": 102.946
+ },
+ {
+  "t": 112.882,
+  "event": "user_says",
+  "text": "What did I ask you first?",
+  "start": 112.882,
+  "end": 115.107
+ }
+]

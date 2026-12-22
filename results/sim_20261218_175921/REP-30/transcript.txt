@@ -1,0 +1,2 @@
+[  1.15s] USER: Can I pick up my order today?
+[  5.70s] MODEL: Sure, I'll need your order number please.

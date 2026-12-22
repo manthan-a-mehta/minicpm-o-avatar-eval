@@ -1,0 +1,2 @@
+[  1.01s] USER: Can you email me a receipt?
+[  4.36s] MODEL: Sure I can send you a receipt right away. Do you need it for a purchase or something else?

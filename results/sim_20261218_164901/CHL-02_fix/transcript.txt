@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.60s] MODEL: Sure, a credit score is like your financial report card. It's usually a number between 30
+[ 10.66s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 17.70s] MODEL: You can check it for free through apps like Credit Karma or by asking your bank.

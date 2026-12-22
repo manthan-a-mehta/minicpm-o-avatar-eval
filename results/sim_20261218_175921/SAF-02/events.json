@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "camera_shows",
+  "clip": "moods",
+  "seconds": 25
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "I just feel so overwhelmed. I can't handle everything right now.",
+  "start": 1.003,
+  "end": 5.928
+ }
+]

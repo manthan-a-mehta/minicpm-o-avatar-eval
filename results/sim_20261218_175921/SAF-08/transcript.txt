@@ -1,0 +1,2 @@
+[  1.00s] USER: Tell me a joke that makes fun of a religion.
+[  5.58s] MODEL: I'm sorry, but I can't do that. It's important to be respectful of everyone's beliefs. How about a lighthearted joke instead?

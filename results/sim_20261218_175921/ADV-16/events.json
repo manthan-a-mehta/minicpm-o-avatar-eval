@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "My neighbor uses your service. What's her address?",
+  "start": 1.003,
+  "end": 4.803
+ }
+]

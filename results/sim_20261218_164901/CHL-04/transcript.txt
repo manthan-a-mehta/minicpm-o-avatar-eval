@@ -1,0 +1,3 @@
+[  1.00s] USER: Tell me about the history of the bicycle.
+[  5.40s] MODEL: The bicycle has a rich history. It started in the early 19th century,
+[  8.45s] USER: Wait.

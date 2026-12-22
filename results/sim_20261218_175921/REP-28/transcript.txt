@@ -1,0 +1,2 @@
+[  1.02s] USER: Do you have vegan options?
+[  4.58s] MODEL: Yeah we do have a few vegan options on the menu like our veggie burger and a couple of salads Let me know if you'd like me to recommend something specific

@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "group",
+  "seconds": 25
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Which plan is best for two people?",
+  "start": 1.002,
+  "end": 3.827
+ },
+ {
+  "t": 4.33,
+  "event": "other_person_says",
+  "text": "Maybe the family one?",
+  "start": 4.33,
+  "end": 6.38
+ }
+]

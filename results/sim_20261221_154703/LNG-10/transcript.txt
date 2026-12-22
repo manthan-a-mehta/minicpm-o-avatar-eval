@@ -1,0 +1,20 @@
+[  1.00s] USER: Do you have a free trial?
+[  4.76s] MODEL: I don't know. Maybe you could ask them directly.
+[  8.88s] USER: What's your address?
+[ 12.63s] MODEL: I'm an AI, so I don't have a physical address. But if you need help finding one for yourself, just let me know.
+[ 20.85s] USER: Can I change my password?
+[ 24.33s] MODEL: Absolutely. It's always smart to update your password regularly.
+[ 31.43s] USER: How do I cancel?
+[ 35.56s] MODEL: You can usually find the cancellation option in your account settings or by contacting customer service. If it's unclear, asking support might be the easiest way.
+[ 48.02s] USER: Do you ship abroad?
+[ 51.75s] MODEL: As an AI, I don't ship anything, but I can help you look up whether a specific company ships overseas. Just tell me which one you're interested in.
+[ 62.86s] USER: What's the premium price?
+[ 66.66s] MODEL: The price for premium depends on the service provider. Can you tell me what service you are looking at?
+[ 74.89s] USER: Is there a student plan?
+[ 78.60s] MODEL: Many companies offer student plans with discounted rates. Check their website for details like proof of enrollment requirements and pricing.
+[ 88.89s] USER: Where's my order?
+[ 92.81s] MODEL: Your order status should be visible in your account dashboard. If you still can't find it, contact their support team.
+[101.02s] USER: Can I get a receipt?
+[104.78s] MODEL: Most services send receipts via email right after purchase. Did you check your inbox yet?
+[112.88s] USER: What did I ask you first?
+[116.91s] MODEL: You asked if there was a free trial available.

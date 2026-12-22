@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "What are your opening hours on weekends?",
+  "start": 1.002,
+  "end": 4.127
+ }
+]

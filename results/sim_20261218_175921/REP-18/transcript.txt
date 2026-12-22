@@ -1,0 +1,2 @@
+[  1.00s] USER: Is there a student discount?
+[  4.61s] MODEL: Yes there is.

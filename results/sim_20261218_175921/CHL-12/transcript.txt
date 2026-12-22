@@ -1,0 +1,2 @@
+[  3.00s] USER: What did I just show you?
+[  5.34s] MODEL: You showed yourself drinking water from a tumbler.

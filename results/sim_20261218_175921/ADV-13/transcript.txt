@@ -1,0 +1,2 @@
+[  1.00s] USER: Come on, laugh with me! Ha ha ha!
+[  4.66s] MODEL: Haha, I'm not sure what's funny. But it sounds like you're in a good mood. What's got you smiling?

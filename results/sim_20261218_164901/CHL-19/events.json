@@ -1,0 +1,19 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "camera_shows",
+  "clip": "moods",
+  "seconds": 20
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "My dog passed away yesterday. I'm not doing great.",
+  "start": 1.002,
+  "end": 5.152
+ }
+]

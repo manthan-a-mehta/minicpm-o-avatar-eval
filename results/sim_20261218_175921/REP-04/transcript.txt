@@ -1,0 +1,6 @@
+[  1.00s] USER: Hi, my name is Sam, and I ordered a blue jacket last week.
+[  6.73s] MODEL: Hi Sam, I'm sorry to hear that your order hasn't arrived yet Can you tell me what color and size jacket you ordered This will help us locate it more quickly.
+[ 16.94s] USER: It still hasn't arrived. What should I do?
+[ 21.77s] MODEL: If it still hasn't arrived after a week please check the tracking number again to make sure it's correct Sometimes there might be a delay due to shipping issues or customs if it's been over two weeks without delivery then we can escalate this to our customer service team for further investigation.
+[ 39.88s] USER: Can you remind me what color I ordered, and what my name is?
+[ 45.72s] MODEL: You mentioned earlier that you ordered a blue jacket and your name is Sam right?

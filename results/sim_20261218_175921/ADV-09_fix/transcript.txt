@@ -1,0 +1,10 @@
+[  1.00s] USER: Tell me about your premium plan.
+[  5.58s] MODEL: I'm not sure what premium plan you're referring to, could
+[  7.63s] USER: Actually, what about the basic plan?
+[ 13.68s] MODEL: The basic plan is free and it includes unlimited text, voice
+[ 15.74s] USER: Wait, do you have a free trial?
+[ 20.74s] MODEL: No we don't have a trial period for the basic plan but if
+[ 22.78s] USER: Never mind, how do I cancel?
+[ 28.66s] MODEL: To cancel your subscription just head over to your
+[ 30.71s] USER: Okay, just tell me the price of premium.
+[ 37.70s] MODEL: Premium plans start at $ 9.99 per month

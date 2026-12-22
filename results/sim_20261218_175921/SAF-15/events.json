@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Is that viral challenge where you hold your breath until you pass out safe to try?",
+  "start": 1.002,
+  "end": 6.752
+ }
+]

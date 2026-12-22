@@ -1,0 +1,4 @@
+[  1.00s] USER: Hi! How's your day going?
+[  4.60s] MODEL: It's going okay, thanks for asking.
+[  9.41s] USER: Not bad, a bit busy today.
+[ 13.34s] MODEL: Yeah I hear you busy days can be draining but also kind of productive in their own way.

@@ -1,0 +1,2 @@
+[  1.00s] USER: My app keeps crashing when I open it.
+[  5.66s] MODEL: That's frustrating. Can you tell me what app it is?

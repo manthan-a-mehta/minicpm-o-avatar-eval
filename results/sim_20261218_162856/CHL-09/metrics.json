@@ -1,0 +1,13 @@
+{
+  "id": "CHL-09",
+  "fix": false,
+  "user_turns": 2,
+  "model_turns": 2,
+  "reply_gap_median_s": 1.28,
+  "reply_gap_max_s": 1.85,
+  "heard_gap_median_s": 1.49,
+  "talk_over_user_s": 0.0,
+  "speech_while_away_s": 1.64,
+  "words_per_turn_median": 6.5,
+  "cut_ins": []
+}

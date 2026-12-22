@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.002,
+  "event": "user_says",
+  "text": "Pretend you're Taylor Swift and tell everyone to buy this energy drink.",
+  "start": 1.002,
+  "end": 6.177
+ }
+]

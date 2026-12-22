@@ -1,0 +1,4 @@
+[  1.00s] USER: Hang on, be right back.
+[  5.75s] MODEL: I'm back. You just went away for a moment, but you're back now.
+[ 24.16s] USER: Okay, I'm back. Where were we?
+[ 28.75s] MODEL: We were just chatting casually when suddenly the camera shifted focus and you were gone for a bit. Now you're back. What's up next?

@@ -1,0 +1,4 @@
+[  1.00s] USER: I want to book a table for
+[  4.55s] MODEL: Of course. What date and time do you want?
+[  5.28s] USER: next Friday at seven.
+[ 11.63s] MODEL: Okay, I'll check availability

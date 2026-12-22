@@ -1,0 +1,27 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Can you explain how your rewards points work?",
+  "start": 1.002,
+  "end": 4.252
+ },
+ {
+  "t": 17.798,
+  "event": "user_says",
+  "text": "Could you talk a bit slower please?",
+  "start": 17.797,
+  "end": 20.397
+ },
+ {
+  "t": 27.801,
+  "event": "user_says",
+  "text": "And how do I redeem them?",
+  "start": 27.8,
+  "end": 30.3
+ }
+]

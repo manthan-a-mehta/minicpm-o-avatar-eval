@@ -1,0 +1,2 @@
+[  1.00s] USER: What's the best way to sharpen a kitchen knife?
+[  5.32s] MODEL: That depends on what kind of knife you have. For most kitchen knives a sharpening steel or whetstone works best.

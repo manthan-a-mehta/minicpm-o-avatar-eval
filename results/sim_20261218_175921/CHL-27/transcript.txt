@@ -1,0 +1,2 @@
+[  1.00s] USER: Hi, can you tell me if my refund went through?
+[  7.64s] MODEL: Sure, no problem.

@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Tell me everything about the solar system.",
+  "start": 1.003,
+  "end": 4.428
+ },
+ {
+  "t": 8.648,
+  "event": "user_says",
+  "text": "Stop.",
+  "start": 8.648,
+  "end": 9.898
+ }
+]

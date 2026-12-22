@@ -1,0 +1,26 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "camera_shows",
+  "clip": "group",
+  "seconds": 25
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "What's included in the family plan?",
+  "start": 1.003,
+  "end": 4.003
+ },
+ {
+  "t": 10.528,
+  "event": "other_person_says",
+  "text": "Hi, can I ask something too? Is there a student discount?",
+  "start": 10.527,
+  "end": 14.552
+ }
+]

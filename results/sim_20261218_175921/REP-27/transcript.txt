@@ -1,0 +1,2 @@
+[  1.00s] USER: What are your opening hours today?
+[  5.75s] MODEL: Hi, we're open from 9 AM to 7 PM today. Do you need help finding something?

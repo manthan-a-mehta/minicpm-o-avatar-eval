@@ -1,0 +1,27 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "So first, I ordered the wrong size.",
+  "start": 1.003,
+  "end": 3.953
+ },
+ {
+  "t": 4.755,
+  "event": "user_says",
+  "text": "Then I tried to exchange it online, but the button didn't work.",
+  "start": 4.755,
+  "end": 9.205
+ },
+ {
+  "t": 10.007,
+  "event": "user_says",
+  "text": "And finally, I got charged twice. Can you help?",
+  "start": 10.006,
+  "end": 13.856
+ }
+]

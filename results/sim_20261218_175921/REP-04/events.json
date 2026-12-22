@@ -1,0 +1,27 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Hi, my name is Sam, and I ordered a blue jacket last week.",
+  "start": 1.003,
+  "end": 4.978
+ },
+ {
+  "t": 16.941,
+  "event": "user_says",
+  "text": "It still hasn't arrived. What should I do?",
+  "start": 16.941,
+  "end": 19.916
+ },
+ {
+  "t": 39.877,
+  "event": "user_says",
+  "text": "Can you remind me what color I ordered, and what my name is?",
+  "start": 39.876,
+  "end": 43.751
+ }
+]

@@ -1,0 +1,4 @@
+[  1.00s] USER: I'd like to book a table for four on Friday.
+[  5.53s] MODEL: I'm sorry, but I can't assist with making restaurant reservations. Is there anything else you need help with?
+[ 13.96s] USER: Actually, different question, do you have parking?
+[ 18.63s] MODEL: Sure thing, do you have a preference for indoor or outdoor parking?

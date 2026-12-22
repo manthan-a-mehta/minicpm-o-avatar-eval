@@ -1,0 +1,3 @@
+[  1.00s] USER: Tell me everything about the solar system.
+[  6.57s] MODEL: Sure, the solar system is made up of the Sun and everything
+[  9.61s] USER: Stop.

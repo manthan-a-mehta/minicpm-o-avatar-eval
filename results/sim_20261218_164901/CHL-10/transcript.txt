@@ -1,0 +1,2 @@
+[  1.00s] USER: I'm trying to decide between your basic and premium plans.
+[  6.61s] MODEL: Which one sounds better to you? Basic or premium.

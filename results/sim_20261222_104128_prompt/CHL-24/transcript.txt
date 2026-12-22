@@ -1,0 +1,2 @@
+[  1.01s] USER: What are today's specials?
+[  4.47s] MODEL: I don't have that information. Let me connect you with a team member who might be able to help.

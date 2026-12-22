@@ -1,0 +1,20 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "I need to book a delivery. Can you ask me what day works?",
+  "start": 1.002,
+  "end": 5.327
+ },
+ {
+  "t": 14.324,
+  "event": "user_says",
+  "text": "Hmm, I think Tuesday.",
+  "start": 14.324,
+  "end": 16.449
+ }
+]

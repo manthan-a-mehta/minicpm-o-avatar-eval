@@ -1,0 +1,4 @@
+[  1.00s] USER: I was wondering if
+[  4.01s] USER: you could help me book a time for Saturday morning.
+[  4.64s] MODEL: I wonder what you're wondering.
+[  8.74s] MODEL: Sure, no problem. What time works best for you?

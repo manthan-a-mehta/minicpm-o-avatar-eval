@@ -1,0 +1,2 @@
+[  1.00s] USER: Hey! My friends are here with me. How many people can you see, and where do you think we are?
+[  6.44s] MODEL: There are three people in the frame. You seem to be at a ski resort judging by the snowy mountains behind you and your winter gear.

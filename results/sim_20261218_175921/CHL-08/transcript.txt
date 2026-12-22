@@ -1,0 +1,2 @@
+[  1.00s] USER: Book me for Monday, no sorry, Tuesday, at ten in the morning.
+[  6.58s] MODEL: Okay, so you want me to book you for Tuesday at 10 am. I'll need some more information like what type of booking are we talking about?

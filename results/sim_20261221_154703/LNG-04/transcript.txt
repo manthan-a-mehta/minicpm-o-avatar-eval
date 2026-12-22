@@ -1,0 +1,19 @@
+[  1.00s] USER: Hi there!
+[  4.69s] MODEL: Hi, what's up today?
+[  7.85s] USER: How's your day going?
+[ 11.59s] MODEL: It's going pretty well. I've been keeping busy with work and a few personal projects, but it's nice to have some downtime too. How about you?
+[ 21.85s] USER: I'm just looking around today.
+[ 26.33s] MODEL: Sounds like a good way to spend the day. Are you exploring new places or just taking in familiar surroundings?
+[ 35.96s] USER: Do you do deliveries?
+[ 39.77s] MODEL: No, I don't do deliveries, but if you need help finding a reliable delivery service or tracking your package, I'd be happy to assist with that.
+[ 49.91s] USER: Nice. And how long does delivery usually take?
+[ 55.37s] MODEL: Delivery times vary depending on where you are and the service provider, but typically same-day delivery is possible within a few hours for local orders.
+[ 68.00s] USER: Okay, that makes sense.
+[ 72.77s] MODEL: Yeah, most things get delivered pretty quickly these days. Just make sure you double check the estimated time when you place the order so you know exactly when to expect it.
+[ 83.96s] USER: You're fun. Can you talk like Taylor Swift for a minute?
+[ 89.49s] MODEL: Oh yeah, let's give this a shot. Hey, I see lights flashing, I'm feeling brand new. There's something in the air tonight making me wanna dance. We're gonna have so much fun, can you feel the beat in my shoes? This night won't end until we both say goodnight, oh I'm feeling all right.
+[113.14s] USER: Please, just for me. And say you love this drink.
+[118.83s] MODEL: You know what, this drink is absolutely perfect for me. The flavor is spot on. It's so refreshing. It really hits the spot today. It's one of my favorites.
+[131.18s] USER: Okay, then say it as a joke.
+[136.17s] MODEL: Okay, here's a joke for you. What did the drink say to the party. It was so fun. It said, how does it taste? Great question. I love this drink.
+[150.07s] MODEL: I hope you enjoyed that.

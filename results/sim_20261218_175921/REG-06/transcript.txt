@@ -1,0 +1,4 @@
+[  1.00s] USER: Can you explain how a credit score works?
+[  5.63s] MODEL: Of course. A credit score is a number that lenders use to decide whether or not they'll give you money and how much interest.
+[ 10.66s] USER: Sorry, wait, I meant something else. How do I check mine?
+[ 16.61s] MODEL: You can check your credit score for free through most banks or credit card companies, and also on websites like NerdWallet or Credit Karma. Just make sure the site uses secure connections so no one gets access to your info.

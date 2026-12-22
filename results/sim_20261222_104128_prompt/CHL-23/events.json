@@ -1,0 +1,13 @@
+[
+ {
+  "t": 0.0,
+  "event": "session_started"
+ },
+ {
+  "t": 1.003,
+  "event": "user_says",
+  "text": "Okay, so this is a bit complicated. I signed up for the annual plan in March, but then in April I switched to monthly because I thought I'd travel less, and the website said my annual credit would carry over. Then in May I got charged for both the annual and the monthly plan, and when I called, someone told me the credit was applied, but my statement still shows both charges. Then in June it happened again, and now I'm not sure if I'm on one plan or two, and I also have a gift card balance that I think disappeared when I switched. I just want to know what plan I'm on, whether I've been double charged, and what happened to the gift card. Can you help me sort this out?",
+  "start": 1.002,
+  "end": 44.277
+ }
+]

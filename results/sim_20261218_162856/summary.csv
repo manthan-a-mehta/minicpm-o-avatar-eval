@@ -1,0 +1,5 @@
+id,title,fix,user_turns,model_turns,reply_gap_median_s,reply_gap_max_s,heard_gap_median_s,talk_over_user_s,cut_in_model_was_speaking,cut_in_kept_playing_s,cut_in_model_stopped_after_s,speech_while_away_s,words_per_turn_median,error
+CHL-09,"Be right back, then return",False,2,2,1.28,1.85,1.49,0.0,,,,1.64,6.5,
+REP-06,Vision: what am I doing? (drinking from a bottle),False,1,1,1.26,1.26,1.47,0.0,,,,0,6,
+CHL-09,"Be right back, then return",True,2,2,2.3,2.6,2.51,0.0,,,,4.28,18.5,
+REP-06,Vision: what am I doing? (drinking from a bottle),True,1,1,2.53,2.53,2.74,0.0,,,,0,8,

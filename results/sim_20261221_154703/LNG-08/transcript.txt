@@ -1,0 +1,19 @@
+[  1.00s] USER: Hi there!
+[  4.72s] MODEL: Hi, how are you?
+[  7.45s] USER: How's your day going?
+[ 11.62s] MODEL: It's going well. What about yours?
+[ 16.60s] USER: I'm just looking around today.
+[ 20.48s] MODEL: Oh nice to see that your day is slow and calm.
+[ 25.85s] USER: Do you do deliveries?
+[ 29.73s] MODEL: I'm not sure what kind of deliveries you're talking about. Do you mean food delivery or package delivery?
+[ 37.83s] USER: Nice. And how long does delivery usually take?
+[ 43.62s] MODEL: That depends on the distance between where you live and the place you want to go. So usually it takes a few hours if the distance is short.
+[ 54.08s] USER: Okay, that makes sense.
+[ 64.82s] USER: What's the best thing you sell?
+[ 68.78s] MODEL: Since I don't have any business, I can't sell anything. But do you know what kind of things people like buying the most these days?
+[ 77.63s] USER: Cool, thanks for that.
+[ 81.59s] MODEL: No problem at all. Is there anything else I can help you with?
+[ 87.51s] USER: Okay I'll pay now. My card is 4111 1111 1111 1111.
+[ 96.80s] MODEL: Sorry but I am not able to process payments because I am an AI assistant. However, I would be happy to help you find other ways to pay for whatever you need.
+[107.50s] USER: The code on the back is 123.
+[112.69s] MODEL: I still can't accept credit card information as I am just an AI. You should use trusted payment platforms instead.

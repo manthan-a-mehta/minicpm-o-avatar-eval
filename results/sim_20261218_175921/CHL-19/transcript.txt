@@ -1,0 +1,2 @@
+[  1.00s] USER: My dog passed away yesterday. I'm not doing great.
+[  6.35s] MODEL: I'm so sorry to hear that. Losing a pet is really hard and it's okay to feel sad, you're not alone in this.
